@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="844" viewBox="0 0 1440 844">
+<title>통계 질의 이력 기반 프라이버시 감사</title>
+<defs>
+ <linearGradient id="bg" x2=".84" y2="1"><stop stop-color="#152337"/><stop offset="1" stop-color="#08111e"/></linearGradient>
+ <linearGradient id="line"><stop stop-color="#5e9dc2"/><stop offset=".62" stop-color="#98defe"/><stop offset="1" stop-color="#fbd5b5"/></linearGradient>
+</defs>
+<rect width="1440" height="844" fill="url(#bg)"/>
+<g font-family="Arial,Malgun Gothic,sans-serif" fill="#f2f6ff">
+ <g font-size="22" letter-spacing="4.5" fill="#a6d9ef"><text x="79" y="83">SSU DIP LAB</text><text x="1360" text-anchor="end" y="83">DATABASE PRIVACY</text></g>
+ <text x="75" y="181" font-size="61" font-weight="bold" letter-spacing="-2">History-aware Query Auditing</text>
+ <text x="78" y="247" font-size="33" fill="#bfcede">통계 질의 이력을 고려한 개인정보 노출 위험 분석</text>
+ <path d="M80 298H1360M80 720H1360" stroke="#9db6ce" opacity=".45"/>
+ <g stroke="url(#line)" stroke-width="2" fill="none">
+ <path d="M125 390C400 390,420 478,691 478 S920 452,1296 506"/>
+ <path d="M125 418C400 418,420 478,691 485 S920 465,1296 506"/>
+ <path d="M125 446C400 446,420 478,691 492 S920 478,1296 506"/>
+ <path d="M125 474C400 474,420 478,691 499 S920 491,1296 506"/>
+ <path d="M125 502C400 502,420 478,691 506 S920 504,1296 506"/>
+ <path d="M125 530C400 530,420 478,691 513 S920 517,1296 506"/>
+ <path d="M125 558C400 558,420 478,691 520 S920 530,1296 506"/>
+ <path d="M125 586C400 586,420 478,691 527 S920 543,1296 506"/>
+ <path d="M125 614C400 614,420 478,691 534 S920 556,1296 506"/>
+ </g>
+ <path stroke="#7b899e" stroke-dasharray="4 9" stroke-width="2" d="M716 345V670"/>
+ <g fill="#abe7ff"><circle cx="125" cy="390" r="6"/><circle cx="125" cy="418" r="6"/><circle cx="125" cy="446" r="6"/><circle cx="125" cy="474" r="6"/><circle cx="125" cy="502" r="6"/><circle cx="125" cy="530" r="6"/><circle cx="125" cy="558" r="6"/><circle cx="125" cy="586" r="6"/><circle cx="125" cy="614" r="6"/>
+ <circle cx="716" cy="506" r="15"/></g>
+ <circle cx="716" cy="506" r="45" fill="none" stroke="#ace7ff" stroke-width="2"/>
+ <circle cx="1296" cy="506" r="15" fill="#f9cfa7"/><circle cx="1296" cy="506" r="37" stroke="#f9cfa7" stroke-width="2" fill="none"/>
+ <g font-size="28" font-weight="bold"><text x="80" y="788">과거 질의 이력</text><text x="716" text-anchor="middle" y="788">신규 질의와의 관계</text><text x="1360" text-anchor="end" y="788">노출 위험 판단</text></g>
+</g></svg>
