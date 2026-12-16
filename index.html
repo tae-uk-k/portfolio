@@ -3,9 +3,9 @@
 <title>김태욱 | 포트폴리오</title><meta name="theme-color" content="#ffffff">
 <meta name="description" content="김태욱의 프로젝트와 연구, 창업, 학교 활동 및 개발 기록">
 <link rel="icon" href="media/taeuk-logo.png">
-<link rel="stylesheet" href="base.css?v=d28c4616b7f0"><link rel="stylesheet" href="film.css?v=f8f2f0137669"><link rel="stylesheet" href="modern.css?v=73e4d843e3dd">
+<link rel="stylesheet" href="base.css?v=d28c4616b7f0"><link rel="stylesheet" href="film.css?v=f8f2f0137669"><link rel="stylesheet" href="modern.css?v=d35eeb26034b">
 <link rel="stylesheet" href="legibility.css?v=e054d3270249">
-<script defer src="site.js?v=37ca4a057fd2"></script><script defer src="modern.js?v=ad53299a3b3d"></script>
+<script defer src="site.js?v=37ca4a057fd2"></script><script defer src="modern.js?v=874910cd5a71"></script>
 
 <link rel="canonical" href="https://tae-uk-k.github.io/portfolio/">
 <meta property="og:type" content="website">
@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://tae-uk-k.github.io/portfolio/">
 <meta property="og:title" content="김태욱 | 포트폴리오">
 <meta property="og:description" content="김태욱의 프로젝트와 연구, 창업, 학교 활동 및 개발 기록">
-<meta property="og:image" content="https://tae-uk-k.github.io/portfolio/media/modern-wide.webp?v=e406ac86bd26">
+<meta property="og:image" content="https://tae-uk-k.github.io/portfolio/media/modern-wide.webp?v=1d7b74aae597">
 <meta property="og:image:alt" content="김태욱의 포트폴리오 첫 화면">
 <meta name="twitter:card" content="summary_large_image">
 </head><body class="film modern concept"><div id="top"></div><a href="#about" class="skip">본문으로 건너뛰기</a>
@@ -154,29 +154,44 @@
    <dialog id="detail" aria-labelledby="project-title"></dialog>
    <dialog id="lightbox" aria-label="화면 확대"><button data-close aria-label="확대 닫기"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button><button id="actual" aria-label="더 크게 보기" aria-pressed="false"><img alt=""></button><div class="light-tools"><button aria-label="이전 화면" data-move="-1"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></button><span aria-live="polite"></span><button aria-label="다음 화면" data-move="1"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></button></div></dialog>
    <template id="case-seelo"><article data-key="seelo" data-kind="개발">
-    <div class="bar"><span>상품 정보 관리 &nbsp; / &nbsp; 2026.10 – 12</span><button data-close aria-label="상세 닫기"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
-    <div class="story">
-    <div class="story-intro">
-    <h2 id="project-title">seelo</h2>
-    <p class="outcome">숭실대학교 Creative Project 참여</p>
-    <p class="summary">상품 상세 페이지에서 이미지에만 담긴 정보를 찾아 글로 옮길 수 있게 돕습니다. 판매자가 승인한 내용만 쇼핑몰에 반영합니다.</p>
-    <dl class="case-facts"><dt>역할</dt><dd class="case-role">상품 정보 조사 · 수정안 승인과 원문 복구 기능 개발</dd><dt>대상</dt><dd class="terms"><span>카페24</span> <span>스마트스토어</span></dd></dl>
-    <p class="contribution"><b>담당 업무</b>카페24 쇼핑몰 100곳에서 상품을 하나씩 골라 상세 페이지를 조사했습니다. AI 개발 도구를 활용해 판매자가 수정안을 승인하고, 반영 결과를 확인하거나 원문으로 되돌리는 기능을 만들었습니다.</p>
+   <div class="bar">
+    <nav class="case-nav" aria-label="프로젝트 상세">
+     <button data-jump="intro" aria-current="location">개요</button>
+     <button data-jump="process">작업 과정</button>
+     <button data-jump="result">결과</button>
+    </nav>
+    <button data-close aria-label="상세 닫기">닫기 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
    </div>
+   <div class="story">
+    <div class="story-intro" data-part="intro">
+     <div class="case-date">상품 정보 관리<span>2026.10 – 12</span></div>
+     <h2 id="project-title" tabindex="-1">seelo</h2>
+     <p class="summary">쇼핑몰 상세 이미지에만 적힌 소재나 규격을 찾아 상품 설명에 넣을 문장을 제안합니다. 판매자가 승인한 내용만 반영합니다.</p>
+     <dl class="case-facts">
+      <dt>역할</dt><dd class="case-role">상품 정보 조사 · 수정안 승인과 원문 복구 기능 개발</dd>
+      <dt>쇼핑몰</dt><dd class="terms"><span>카페24</span> <span>스마트스토어</span></dd>
+      <dt>참여</dt><dd class="outcome">숭실대학교 Creative Project 참여</dd>
+     </dl>
+    </div>
+    <section class="case-credit">
+     <h3>맡은 일</h3>
+     <p class="contribution">카페24 쇼핑몰 100곳에서 상품을 하나씩 골라 상세 페이지를 조사했습니다. AI 개발 도구를 활용해 판매자가 수정안을 승인하고, 반영 결과를 확인하거나 원문으로 되돌리는 기능을 만들었습니다.</p>
+     <a class="deep case-link" href="https://github.com/tae-uk-k/26-2-Creative-Project/pull/1" target="_blank" rel="noreferrer">개발 PR <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </section>
     <section class="viewer" aria-label="seelo 작업 자료" aria-roledescription="갤러리">
     <div class="legend">
-      <div class="photo-copy" aria-live="polite" aria-atomic="true"><div><b>01 / 13</b> <small>제품 시연</small></div><span>AI가 읽을 수 있는 상품 정보 점검</span></div>
+      <div class="photo-copy" aria-live="polite" aria-atomic="true"><div><b>01 / 13</b> <small>제품 시연</small></div><span>판매자가 선택한 변경 사항 승인</span></div>
       <div class="steps"><button data-expand aria-haspopup="dialog" aria-label="자료 확대" title="자료 확대"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M21 3l-7 7M3 14v7h7M3 21l7-7"/></svg></button>
        <button data-step="-1" aria-label="이전 자료"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></button><button data-step="1" aria-label="다음 자료"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></button></div>
     </div>
     <div class="screens">
      <button class="peek" data-step="-1" aria-label="이전 자료" tabindex="-1" hidden><img alt="" draggable="false"></button><button class="peek" data-step="1" aria-label="다음 자료" tabindex="-1" hidden><img alt="" draggable="false"></button>
-     <button data-zoom aria-haspopup="dialog" aria-label="AI가 읽을 수 있는 상품 정보 점검 확대"><img draggable="false" alt="AI가 읽을 수 있는 상품 정보 점검" src="media/seelo-f31.webp"></button>
+     <button data-zoom aria-haspopup="dialog" aria-label="판매자가 선택한 변경 사항 승인 확대"><img draggable="false" alt="판매자가 선택한 변경 사항 승인" src="media/seelo-f93.webp"></button>
     </div>
-    <div class="strip" role="group" aria-label="자료 선택" ><button data-select="0" data-src="media/seelo-f31.webp" data-caption="AI가 읽을 수 있는 상품 정보 점검" data-kind="제품 시연" data-shape="wide" aria-label="1 / 13 · 제품 시연 · AI가 읽을 수 있는 상품 정보 점검" aria-pressed="true" tabindex="0">
-      <img src="media/mini-seelo-f31.webp" width="1210" height="787" alt="" draggable="false"></button><button data-select="1" data-src="media/seelo-f82.webp" data-caption="기존 설명과 수정 제안 대조" data-kind="제품 시연" data-shape="wide" aria-label="2 / 13 · 제품 시연 · 기존 설명과 수정 제안 대조" aria-pressed="false" tabindex="-1">
-      <img src="media/mini-seelo-f82.webp" width="1450" height="1250" alt="" draggable="false"></button><button data-select="2" data-src="media/seelo-f93.webp" data-caption="판매자가 선택한 변경 사항 승인" data-kind="제품 시연" data-shape="wide" aria-label="3 / 13 · 제품 시연 · 판매자가 선택한 변경 사항 승인" aria-pressed="false" tabindex="-1">
-      <img src="media/mini-seelo-f93.webp" width="1356" height="880" alt="" draggable="false"></button><button data-select="3" data-src="media/seelo-f103.webp" data-caption="쇼핑몰 반영 단계와 진행 상황" data-kind="제품 시연" data-shape="wide" aria-label="4 / 13 · 제품 시연 · 쇼핑몰 반영 단계와 진행 상황" aria-pressed="false" tabindex="-1">
+    <div class="strip" role="group" aria-label="자료 선택" ><button data-select="0" data-src="media/seelo-f93.webp" data-caption="판매자가 선택한 변경 사항 승인" data-kind="제품 시연" data-shape="wide" aria-label="1 / 13 · 제품 시연 · 판매자가 선택한 변경 사항 승인" aria-pressed="true" tabindex="0">
+      <img src="media/mini-seelo-f93.webp" width="1356" height="880" alt="" draggable="false"></button><button data-select="1" data-src="media/seelo-f31.webp" data-caption="AI가 읽을 수 있는 상품 정보 점검" data-kind="제품 시연" data-shape="wide" aria-label="2 / 13 · 제품 시연 · AI가 읽을 수 있는 상품 정보 점검" aria-pressed="false" tabindex="-1">
+      <img src="media/mini-seelo-f31.webp" width="1210" height="787" alt="" draggable="false"></button><button data-select="2" data-src="media/seelo-f82.webp" data-caption="기존 설명과 수정 제안 대조" data-kind="제품 시연" data-shape="wide" aria-label="3 / 13 · 제품 시연 · 기존 설명과 수정 제안 대조" aria-pressed="false" tabindex="-1">
+      <img src="media/mini-seelo-f82.webp" width="1450" height="1250" alt="" draggable="false"></button><button data-select="3" data-src="media/seelo-f103.webp" data-caption="쇼핑몰 반영 단계와 진행 상황" data-kind="제품 시연" data-shape="wide" aria-label="4 / 13 · 제품 시연 · 쇼핑몰 반영 단계와 진행 상황" aria-pressed="false" tabindex="-1">
       <img src="media/mini-seelo-f103.webp" width="1450" height="690" alt="" draggable="false"></button><button data-select="4" data-src="media/seelo-f108.webp" data-caption="공개된 페이지에서 반영 결과 확인" data-kind="제품 시연" data-shape="wide" aria-label="5 / 13 · 제품 시연 · 공개된 페이지에서 반영 결과 확인" aria-pressed="false" tabindex="-1">
       <img src="media/mini-seelo-f108.webp" width="1450" height="940" alt="" draggable="false"></button><button data-select="5" data-src="media/seelo-night.webp" data-caption="쇼핑몰 판매자를 위한 데스크톱 소개 페이지" data-kind="디자인 시안" data-shape="wide" aria-label="6 / 13 · 디자인 시안 · 쇼핑몰 판매자를 위한 데스크톱 소개 페이지" aria-pressed="false" tabindex="-1">
       <img src="media/mini-seelo-night.webp" width="1440" height="900" alt="" draggable="false"></button><button data-select="6" data-src="media/seelo-studio.webp" data-caption="여러 쇼핑몰 화면을 조합한 seelo 로고" data-kind="소개 영상" data-shape="wide" aria-label="7 / 13 · 소개 영상 · 여러 쇼핑몰 화면을 조합한 seelo 로고" aria-pressed="false" tabindex="-1">
@@ -189,9 +204,15 @@
       <img src="media/mini-seelo-knit.webp" width="1536" height="1024" alt="" draggable="false"></button></div>
    </section>
     <div class="story-body">
-
-    <h3>사진을 빼고 읽으면 어떤 정보가 남을까</h3><p>상품 100개 중 3개는 판정을 보류했습니다. 나머지 97개는 모두 상품명과 품목을 텍스트로 확인할 수 있었습니다. 그중 12개는 상세 페이지의 텍스트에 옵션, 소재, 규격, 특징, 사용법이 하나도 없었습니다.</p><p>판매자가 고른 항목만 수정합니다. 저장 도중 응답이 끊기면 쇼핑몰에 공개된 페이지부터 다시 읽습니다. 이미 반영된 내용을 두 번 저장하지 않기 위해서입니다.</p>
-    <div class="demo"><small>카페24 표본 조사</small><h3>상품 100개 분석 결과</h3>
+     <section class="case-row" data-part="process">
+      <h3 tabindex="-1">작업 과정</h3>
+      <div class="case-text"><h4>상품 사진을 빼면 어떤 정보가 남을까</h4>
+       <p>분석한 상품 97개 중 12개는 상세 페이지의 텍스트에 옵션, 소재, 규격, 특징, 사용법이 하나도 없었습니다. 상품명과 품목은 97개 모두 확인할 수 있었습니다. 나머지 3개는 판정을 보류했습니다.</p><p>판매자가 필요한 설명만 골라 반영할 수 있게 했습니다. 저장 도중 응답이 끊기면 공개된 상품 페이지부터 다시 확인합니다. 같은 내용을 두 번 저장하지 않기 위해서입니다.</p>
+      </div>
+     </section>
+     <section class="case-row" data-part="result">
+      <h3 tabindex="-1">검증 범위</h3>
+      <div class="case-text"><p>카페24와 스마트스토어 테스트 계정에서 수정안을 적용한 뒤 이전 내용으로 되돌릴 수 있는지 확인했습니다.</p><div class="demo"><small>카페24 표본 조사</small><h3>상품 100개 분석 결과</h3>
    <div class="options"><button aria-pressed="true">자체 기준</button><button aria-pressed="false">상품 식별</button><button aria-pressed="false">비교 정보</button></div>
    <div aria-live="polite"><div class="answer" >
    <div class="chart" aria-hidden="true"><i class="marked"></i><i class="marked"></i><i class="marked"></i><i class="marked"></i><i class="marked"></i><i class="marked"></i><i class="marked"></i><i class="marked"></i><i class="marked"></i><i class="marked"></i><i class="marked"></i><i class="marked"></i><i class="marked"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="void"></i><i class="void"></i><i class="void"></i></div>
@@ -202,41 +223,63 @@
    <p>판정한 97개 모두 상품명과 품목을 확인했습니다.</p></div><div class="answer" hidden>
    <div class="chart" aria-hidden="true"><i class="marked"></i><i class="marked"></i><i class="marked"></i><i class="marked"></i><i class="marked"></i><i class="marked"></i><i class="marked"></i><i class="marked"></i><i class="marked"></i><i class="marked"></i><i class="marked"></i><i class="marked"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="void"></i><i class="void"></i><i class="void"></i></div>
 
-   <p>판정한 97개 중 12개는 다섯 항목 모두 글로 확인할 수 없었습니다.</p></div></div></div>
-    <h3>검증 범위</h3><p>카페24와 스마트스토어 테스트 계정에서 수정안을 적용한 뒤 이전 내용으로 되돌릴 수 있는지 확인했습니다.</p>
-    <a class="deep" href="https://github.com/tae-uk-k/26-2-Creative-Project/pull/1" target="_blank" rel="noreferrer">개발 PR <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-    <a class="forward" href="#project/quiz"><small>다음 프로젝트</small><strong>한 문제씩</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
-    </div></div></article></template><template id="case-quiz"><article data-key="quiz" data-kind="개발">
-    <div class="bar"><span>강의 문제집 &nbsp; / &nbsp; 2026.10 – 12</span><button data-close aria-label="상세 닫기"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
-    <div class="story">
-    <div class="story-intro">
-    <h2 id="project-title">한 문제씩</h2>
-    <p class="outcome">개인 프로젝트</p>
-    <p class="summary">강의 자료 여러 개에서 출제 범위를 고르면 연습 문제가 만들어집니다. 문제를 풀다가 해설이 궁금하면 근거가 나온 PDF 페이지를 바로 열 수 있습니다.</p>
-    <dl class="case-facts"><dt>역할</dt><dd class="case-role">문항 생성과 중복 검토 · 작업 복구 기능 개발</dd><dt>기술</dt><dd class="terms"><span>Node.js</span> <span>PDF.js</span> <span>Codex</span> <span>Claude Code</span></dd></dl>
-    <p class="contribution"><b>담당 업무</b>출제 범위를 고르는 화면과 풀이 중 원문을 찾아보는 화면을 설계했습니다. AI 개발 도구를 활용해 비슷한 문항을 걸러내고 중단된 작업을 이어 가는 기능을 만들었습니다.</p>
+   <p>판정한 97개 중 12개는 다섯 항목 모두 글로 확인할 수 없었습니다.</p></div></div></div></div>
+     </section>
+     <a class="forward" href="#project/quiz"><small>다음 프로젝트</small><strong>한 문제씩</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
+    </div>
    </div>
+  </article></template><template id="case-quiz"><article data-key="quiz" data-kind="개발">
+   <div class="bar">
+    <nav class="case-nav" aria-label="프로젝트 상세">
+     <button data-jump="intro" aria-current="location">개요</button>
+     <button data-jump="process">작업 과정</button>
+     <button data-jump="result">결과</button>
+    </nav>
+    <button data-close aria-label="상세 닫기">닫기 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+   </div>
+   <div class="story">
+    <div class="story-intro" data-part="intro">
+     <div class="case-date">강의 문제집<span>2026.10 – 12</span></div>
+     <h2 id="project-title" tabindex="-1">한 문제씩</h2>
+     <p class="summary">강의 PDF로 연습 문제를 만드는 웹앱입니다. 해설에서 근거가 나온 강의 자료의 해당 페이지를 바로 열 수 있습니다.</p>
+     <dl class="case-facts">
+      <dt>역할</dt><dd class="case-role">문항 생성과 중복 검토 · 작업 복구 기능 개발</dd>
+      <dt>기술</dt><dd class="terms"><span>Node.js</span> <span>PDF.js</span> <span>Codex</span> <span>Claude Code</span></dd>
+      <dt>유형</dt><dd class="outcome">개인 프로젝트</dd>
+     </dl>
+    </div>
+    <section class="case-credit">
+     <h3>맡은 일</h3>
+     <p class="contribution">출제 범위를 고르는 화면과 풀이 중 원문을 찾아보는 화면을 설계했습니다. AI 개발 도구를 활용해 비슷한 문항을 걸러내고 중단된 작업을 이어 가는 기능을 만들었습니다.</p>
+
+    </section>
     <section class="viewer" aria-label="한 문제씩 작업 자료" aria-roledescription="갤러리">
     <div class="legend">
-      <div class="photo-copy" aria-live="polite" aria-atomic="true"><div><b>01 / 05</b> <small>검수 화면</small></div><span>문제집 목록과 자료별 생성 상태</span></div>
+      <div class="photo-copy" aria-live="polite" aria-atomic="true"><div><b>01 / 05</b> <small>검수 화면</small></div><span>출제에 사용할 자료와 문항 수 선택</span></div>
       <div class="steps"><button data-expand aria-haspopup="dialog" aria-label="자료 확대" title="자료 확대"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M21 3l-7 7M3 14v7h7M3 21l7-7"/></svg></button>
        <button data-step="-1" aria-label="이전 자료"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></button><button data-step="1" aria-label="다음 자료"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></button></div>
     </div>
     <div class="screens">
      <button class="peek" data-step="-1" aria-label="이전 자료" tabindex="-1" hidden><img alt="" draggable="false"></button><button class="peek" data-step="1" aria-label="다음 자료" tabindex="-1" hidden><img alt="" draggable="false"></button>
-     <button data-zoom aria-haspopup="dialog" aria-label="문제집 목록과 자료별 생성 상태 확대"><img draggable="false" alt="문제집 목록과 자료별 생성 상태" src="media/quiz-library.webp"></button>
+     <button data-zoom aria-haspopup="dialog" aria-label="출제에 사용할 자료와 문항 수 선택 확대"><img draggable="false" alt="출제에 사용할 자료와 문항 수 선택" src="media/quiz-source.jpg"></button>
     </div>
-    <div class="strip" role="group" aria-label="자료 선택" ><button data-select="0" data-src="media/quiz-library.webp" data-caption="문제집 목록과 자료별 생성 상태" data-kind="검수 화면" data-shape="wide" aria-label="1 / 5 · 검수 화면 · 문제집 목록과 자료별 생성 상태" aria-pressed="true" tabindex="0">
-      <img src="media/mini-quiz-library.webp" width="1265" height="712" alt="" draggable="false"></button><button data-select="1" data-src="media/quiz-source.jpg" data-caption="출제에 사용할 자료와 문항 수 선택" data-kind="검수 화면" data-shape="wide" aria-label="2 / 5 · 검수 화면 · 출제에 사용할 자료와 문항 수 선택" aria-pressed="false" tabindex="-1">
-      <img src="media/mini-quiz-source.webp" width="1265" height="1093" alt="" draggable="false"></button><button data-select="2" data-src="media/quiz-monitor.png" data-caption="여러 자료의 문항 생성 진행 상황" data-kind="검수 화면" data-shape="wide" aria-label="3 / 5 · 검수 화면 · 여러 자료의 문항 생성 진행 상황" aria-pressed="false" tabindex="-1">
+    <div class="strip" role="group" aria-label="자료 선택" ><button data-select="0" data-src="media/quiz-source.jpg" data-caption="출제에 사용할 자료와 문항 수 선택" data-kind="검수 화면" data-shape="wide" aria-label="1 / 5 · 검수 화면 · 출제에 사용할 자료와 문항 수 선택" aria-pressed="true" tabindex="0">
+      <img src="media/mini-quiz-source.webp" width="1265" height="1093" alt="" draggable="false"></button><button data-select="1" data-src="media/quiz-library.webp" data-caption="문제집 목록과 자료별 생성 상태" data-kind="검수 화면" data-shape="wide" aria-label="2 / 5 · 검수 화면 · 문제집 목록과 자료별 생성 상태" aria-pressed="false" tabindex="-1">
+      <img src="media/mini-quiz-library.webp" width="1265" height="712" alt="" draggable="false"></button><button data-select="2" data-src="media/quiz-monitor.png" data-caption="여러 자료의 문항 생성 진행 상황" data-kind="검수 화면" data-shape="wide" aria-label="3 / 5 · 검수 화면 · 여러 자료의 문항 생성 진행 상황" aria-pressed="false" tabindex="-1">
       <img src="media/mini-quiz-monitor.webp" width="1265" height="712" alt="" draggable="false"></button><button data-select="3" data-src="media/quiz-phone.webp" data-caption="휴대폰에서 확인하는 문제집 목록" data-kind="모바일 검수" data-shape="phone" aria-label="4 / 5 · 모바일 검수 · 휴대폰에서 확인하는 문제집 목록" aria-pressed="false" tabindex="-1">
       <img src="media/mini-quiz-phone.webp" width="375" height="812" alt="" draggable="false"></button><button data-select="4" data-src="media/quiz-results.webp" data-caption="점수와 문항별 풀이 결과" data-kind="채점 검수" data-shape="wide" aria-label="5 / 5 · 채점 검수 · 점수와 문항별 풀이 결과" aria-pressed="false" tabindex="-1">
       <img src="media/mini-quiz-results.webp" width="1280" height="1165" alt="" draggable="false"></button></div>
    </section>
     <div class="story-body">
-
-    <h3>검수만 다시 하면 되는데 문제까지 바뀌었습니다</h3><p>만들어 둔 문제를 검수하다가 연결이 끊겼습니다. 검수를 다시 요청했더니 문제까지 처음부터 새로 만들어졌습니다.</p><p>만든 문제는 먼저 저장하고 검수 진행 상황은 따로 기록합니다. 이미 문제가 있으면 다음 시도에서는 검수만 다시 시작합니다.</p>
-    <div class="demo"><small>동작 예시</small><h3>검수 중단 및 복구 절차</h3>
+     <section class="case-row" data-part="process">
+      <h3 tabindex="-1">작업 과정</h3>
+      <div class="case-text"><h4>문제는 그대로 두고 검수만 다시 시작하기</h4>
+       <p>만들어 둔 문제를 검수하다가 연결이 끊겼습니다. 검수를 다시 요청했더니 문제까지 처음부터 새로 만들어졌습니다.</p><p>만든 문제는 먼저 저장하고 검수 진행 상황은 따로 기록합니다. 이미 문제가 있으면 다음 시도에서는 검수만 다시 시작합니다.</p>
+      </div>
+     </section>
+     <section class="case-row" data-part="result">
+      <h3 tabindex="-1">검증 결과</h3>
+      <div class="case-text"><p>검수를 다시 요청해도 기존 문제가 그대로 남는 것을 확인했습니다. 같은 PDF를 다른 이름으로 올려도 앞서 분석한 결과를 다시 쓸 수 있습니다.</p><div class="demo"><small>동작 예시</small><h3>검수 중단 및 복구 절차</h3>
    <div class="options"><button aria-pressed="true">생성 완료</button><button aria-pressed="false">연결 중단</button><button aria-pressed="false">재시도</button></div>
    <div aria-live="polite"><div class="answer" >
    <b>문제 저장</b>
@@ -247,20 +290,36 @@
    <p>검수 응답이 없어도 먼저 만든 문제는 보존합니다.</p></div><div class="answer" hidden>
    <b>이어서 검수</b>
 
-   <p>저장한 문제를 불러와 검수만 다시 실행합니다.</p></div></div></div>
-    <h3>검증</h3><p>검수를 다시 요청해도 기존 문제가 그대로 남는 것을 확인했습니다. 같은 PDF를 다른 이름으로 올려도 앞서 분석한 결과를 다시 쓸 수 있습니다.</p>
-
-    <a class="forward" href="#project/alarm"><small>다음 프로젝트</small><strong>절대 알람</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
-    </div></div></article></template><template id="case-alarm"><article data-key="alarm" data-kind="배포">
-    <div class="bar"><span>시간표 알람 &nbsp; / &nbsp; 2026.10</span><button data-close aria-label="상세 닫기"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
-    <div class="story">
-    <div class="story-intro">
-    <h2 id="project-title">절대 알람</h2>
-    <p class="outcome">GitHub에 Android v0.6.2 설치 파일 공개</p>
-    <p class="summary">시간표에서 요일마다 첫 수업을 찾아 일어날 시간과 집을 나설 시간을 따로 알려 줍니다.</p>
-    <dl class="case-facts"><dt>역할</dt><dd class="case-role">시간표 인식과 알람 설계 · Android 앱 개발</dd><dt>기술</dt><dd class="terms"><span>Kotlin</span> <span>Android</span> <span>ML Kit</span></dd></dl>
-    <p class="contribution"><b>담당 업무</b>시간표를 읽는 방식과 기상 미션, 위치에 따른 출발 알림을 설계했습니다. AI 코딩 도구로 앱을 개발하고 에뮬레이터에서 권한 설정을 바꿔 가며 테스트했습니다.</p>
+   <p>저장한 문제를 불러와 검수만 다시 실행합니다.</p></div></div></div></div>
+     </section>
+     <a class="forward" href="#project/alarm"><small>다음 프로젝트</small><strong>절대 알람</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
+    </div>
    </div>
+  </article></template><template id="case-alarm"><article data-key="alarm" data-kind="배포">
+   <div class="bar">
+    <nav class="case-nav" aria-label="프로젝트 상세">
+     <button data-jump="intro" aria-current="location">개요</button>
+     <button data-jump="process">작업 과정</button>
+     <button data-jump="result">결과</button>
+    </nav>
+    <button data-close aria-label="상세 닫기">닫기 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+   </div>
+   <div class="story">
+    <div class="story-intro" data-part="intro">
+     <div class="case-date">시간표 알람<span>2026.10</span></div>
+     <h2 id="project-title" tabindex="-1">절대 알람</h2>
+     <p class="summary">시간표에서 요일마다 첫 수업을 찾아 일어날 시간과 집을 나설 시간을 따로 알려 줍니다.</p>
+     <dl class="case-facts">
+      <dt>역할</dt><dd class="case-role">시간표 인식과 알람 설계 · Android 앱 개발</dd>
+      <dt>기술</dt><dd class="terms"><span>Kotlin</span> <span>Android</span> <span>ML Kit</span></dd>
+      <dt>배포</dt><dd class="outcome">GitHub에 Android v0.6.2 설치 파일 공개</dd>
+     </dl>
+    </div>
+    <section class="case-credit">
+     <h3>맡은 일</h3>
+     <p class="contribution">시간표를 읽는 방식과 기상 미션, 위치에 따른 출발 알림을 설계했습니다. AI 코딩 도구로 앱을 개발하고 에뮬레이터에서 권한 설정을 바꿔 가며 테스트했습니다.</p>
+     <a class="deep case-link" href="https://github.com/tae-uk-k/absolute-alarm/releases/tag/v0.6.2" target="_blank" rel="noreferrer">v0.6.2 릴리스 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </section>
     <section class="viewer" aria-label="절대 알람 작업 자료" aria-roledescription="갤러리">
     <div class="legend">
       <div class="photo-copy" aria-live="polite" aria-atomic="true"><div><b>01 / 06</b> <small>앱 검수</small></div><span>활성화된 알람과 다음 기상 시각</span></div>
@@ -280,9 +339,15 @@
       <img src="media/mini-alarm-attend.webp" width="1080" height="2340" alt="" draggable="false"></button></div>
    </section>
     <div class="story-body">
-
-    <h3>시간표에서 월요일 첫 수업을 찾는 법</h3><p>수업 이름만 읽어서는 몇 시에 시작하는지 알 수 없습니다. ML Kit로 읽은 한글이 어느 칸에 있는지, 그 칸에 색이 칠해져 있는지 함께 봅니다.</p><p>앱이 잘못 읽은 수업 시간이나 공강일은 저장 전에 고칠 수 있습니다. 확인을 마치면 일주일 치 알람이 한 번에 설정됩니다. 위치를 확인할 수 없는 날에는 출발 알람을 그대로 울립니다.</p>
-    <div class="demo"><small>동작 예시</small><h3>첫 수업과 출발 알림</h3>
+     <section class="case-row" data-part="process">
+      <h3 tabindex="-1">작업 과정</h3>
+      <div class="case-text"><h4>시간표 사진에서 요일별 첫 수업 찾기</h4>
+       <p>수업 이름만 읽어서는 몇 시에 시작하는지 알 수 없습니다. ML Kit로 읽은 한글이 어느 칸에 있는지, 그 칸에 색이 칠해져 있는지 함께 봅니다.</p><p>앱이 잘못 읽은 수업 시간이나 공강일은 저장 전에 고칠 수 있습니다. 확인을 마치면 일주일 치 알람이 한 번에 설정됩니다. 위치를 확인할 수 없는 날에는 출발 알람을 그대로 울립니다.</p>
+      </div>
+     </section>
+     <section class="case-row" data-part="result">
+      <h3 tabindex="-1">테스트와 배포</h3>
+      <div class="case-text"><p>단위 테스트 50건을 실행하고 에뮬레이터에서 13가지 동작을 확인했습니다. Android v0.6.2 설치 파일은 GitHub에 공개했습니다.</p><div class="demo"><small>동작 예시</small><h3>첫 수업과 출발 알림</h3>
    <div class="options"><button aria-pressed="true">첫 수업</button><button aria-pressed="false">집에 있음</button><button aria-pressed="false">위치 미확인</button></div>
    <div aria-live="polite"><div class="answer" >
    <b>09시 수업</b>
@@ -293,20 +358,36 @@
    <p>출발 시각이 됐는데 집에 있으면 알람을 울립니다.</p></div><div class="answer" hidden>
    <b>출발 알림 유지</b>
 
-   <p>위치를 확인하지 못했다는 이유로 이미 출발했다고 판단하지 않습니다.</p></div></div></div>
-    <h3>배포</h3><p>단위 테스트 50건을 실행하고 에뮬레이터에서 13가지 동작을 확인했습니다. Android v0.6.2 설치 파일은 GitHub에 공개했습니다.</p>
-    <a class="deep" href="https://github.com/tae-uk-k/absolute-alarm/releases/tag/v0.6.2" target="_blank" rel="noreferrer">v0.6.2 릴리스 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-    <a class="forward" href="#project/yurok"><small>다음 프로젝트</small><strong>유록</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
-    </div></div></article></template><template id="case-yurok"><article data-key="yurok" data-kind="참가">
-    <div class="bar"><span>온라인 추모 &nbsp; / &nbsp; 2026.08</span><button data-close aria-label="상세 닫기"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
-    <div class="story">
-    <div class="story-intro">
-    <h2 id="project-title">유록</h2>
-    <p class="outcome">숭실대학교 UNITHON 참가</p>
-    <p class="summary">장례 기간에는 온라인으로 조문하고, 장례를 마친 뒤에는 고인과 함께한 기억을 나누는 서비스 시제품입니다.</p>
-    <dl class="case-facts"><dt>역할</dt><dd class="case-role">팀 대표 · PO · 온라인 제단과 추억관 시제품 개발</dd><dt>기술</dt><dd class="terms"><span>React</span> <span>TypeScript</span> <span>Vite</span> <span>Next.js</span></dd></dl>
-    <p class="contribution"><b>담당 업무</b>UNITHON 7팀 대표이자 PO로 기획을 맡아 팀원들과 사업계획서를 썼습니다. 온라인 제단과 추억관은 제가 프런트엔드 시제품으로 만들었습니다.</p>
+   <p>위치를 확인하지 못했다는 이유로 이미 출발했다고 판단하지 않습니다.</p></div></div></div></div>
+     </section>
+     <a class="forward" href="#project/yurok"><small>다음 프로젝트</small><strong>유록</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
+    </div>
    </div>
+  </article></template><template id="case-yurok"><article data-key="yurok" data-kind="참가">
+   <div class="bar">
+    <nav class="case-nav" aria-label="프로젝트 상세">
+     <button data-jump="intro" aria-current="location">개요</button>
+     <button data-jump="process">작업 과정</button>
+     <button data-jump="result">결과</button>
+    </nav>
+    <button data-close aria-label="상세 닫기">닫기 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+   </div>
+   <div class="story">
+    <div class="story-intro" data-part="intro">
+     <div class="case-date">온라인 추모<span>2026.08</span></div>
+     <h2 id="project-title" tabindex="-1">유록</h2>
+     <p class="summary">장례 기간에는 온라인으로 조문하고, 장례를 마친 뒤에는 고인과 함께한 기억을 나누는 서비스 시제품입니다.</p>
+     <dl class="case-facts">
+      <dt>역할</dt><dd class="case-role">팀 대표 · PO · 온라인 제단과 추억관 시제품 개발</dd>
+      <dt>기술</dt><dd class="terms"><span>React</span> <span>TypeScript</span> <span>Vite</span> <span>Next.js</span></dd>
+      <dt>참가</dt><dd class="outcome">숭실대학교 UNITHON 참가</dd>
+     </dl>
+    </div>
+    <section class="case-credit">
+     <h3>맡은 일</h3>
+     <p class="contribution">UNITHON 7팀 대표이자 PO로 기획을 맡아 팀원들과 사업계획서를 썼습니다. 온라인 제단과 추억관은 제가 프런트엔드 시제품으로 만들었습니다.</p>
+     <a class="deep case-link" href="https://github.com/mango-flavored-claude/frontend/commit/7ed828d215ef04dc3b04017c64f5af76f2da0408" target="_blank" rel="noreferrer">팀 시제품 변경 기록 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </section>
     <section class="viewer" aria-label="유록 작업 자료" aria-roledescription="갤러리">
     <div class="legend">
       <div class="photo-copy" aria-live="polite" aria-atomic="true"><div><b>01 / 07</b> <small>팀 시제품</small></div><span>추억관에서 고인의 일상을 둘러보는 기억의 마당</span></div>
@@ -327,9 +408,15 @@
       <img src="media/mini-yurok-painting.webp" width="1730" height="909" alt="" draggable="false"></button></div>
    </section>
     <div class="story-body">
-
-    <h3>장례를 마치고 다시 찾아왔을 때</h3><p>장례 기간에는 조문하러 온 분들이 국화를 올릴 수 있도록 온라인 제단을 앞에 두었습니다.</p><p>장례가 끝나면 추억관이 중심이 됩니다. 가족과 지인이 각자 기억하는 고인의 모습을 사진과 글로 남기고, 시간이 지나도 다시 꺼내 볼 수 있는 곳입니다.</p>
-    <div class="demo"><small>동작 예시</small><h3>방문 시점에 따른 화면</h3>
+     <section class="case-row" data-part="process">
+      <h3 tabindex="-1">작업 과정</h3>
+      <div class="case-text"><h4>장례가 끝난 뒤 다시 찾는 추모 공간</h4>
+       <p>장례 기간에는 조문하러 온 분들이 국화를 올릴 수 있도록 온라인 제단을 앞에 두었습니다.</p><p>장례가 끝나면 추억관이 중심이 됩니다. 가족과 지인이 각자 기억하는 고인의 모습을 사진과 글로 남기고, 시간이 지나도 다시 꺼내 볼 수 있는 곳입니다.</p>
+      </div>
+     </section>
+     <section class="case-row" data-part="result">
+      <h3 tabindex="-1">대회 참가</h3>
+      <div class="case-text"><p>숭실대학교 UNITHON에 팀 대표로 참가해 시제품과 사업계획을 발표 자료에 담았습니다.</p><div class="demo"><small>동작 예시</small><h3>방문 시점에 따른 화면</h3>
    <div class="options"><button aria-pressed="true">장례 기간</button><button aria-pressed="false">장례 이후</button></div>
    <div aria-live="polite"><div class="answer" >
    <b>온라인 제단</b>
@@ -337,40 +424,62 @@
    <p>부고를 받은 사람이 국화를 올리고, 아래로 스크롤해 기억을 남깁니다.</p></div><div class="answer" hidden>
    <b>추억관</b>
 
-   <p>시간이 흐른 뒤에는 함께 쓴 글과 사진을 중심으로 공간을 다시 엽니다.</p></div></div></div>
-    <h3>대회 참가</h3><p>숭실대학교 UNITHON에 팀 대표로 참가해 시제품과 사업계획을 발표 자료에 담았습니다.</p>
-    <a class="deep" href="https://github.com/mango-flavored-claude/frontend/commit/7ed828d215ef04dc3b04017c64f5af76f2da0408" target="_blank" rel="noreferrer">팀 시제품 변경 기록 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-    <a class="forward" href="#project/ax"><small>다음 프로젝트</small><strong>대외협력국AX</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
-    </div></div></article></template><template id="case-ax"><article data-key="ax" data-kind="참가">
-    <div class="bar"><span>제휴 업무 &nbsp; / &nbsp; 2026.08 – 12</span><button data-close aria-label="상세 닫기"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
-    <div class="story">
-    <div class="story-intro">
-    <h2 id="project-title">대외협력국AX</h2>
-    <p class="outcome">SSU Coop Mailer로 숭실 AI 경진대회 참가</p>
-    <p class="summary">숭실대 총학생회 대외협력국에서 기업 제휴를 맡으면서 만든 Windows 프로그램입니다.</p>
-    <dl class="case-facts"><dt>역할</dt><dd class="case-role">기업 제휴 실무 · 제안서 작성과 메일 발송 자동화</dd><dt>기술</dt><dd class="terms"><span>Python</span> <span>Gmail API</span> <span>PowerPoint</span> <span>Figma</span></dd></dl>
-    <p class="contribution"><b>담당 업무</b>기업마다 제안서 내용을 바꿔 메일로 보내는 작업을 자동화했습니다. 이후 AI 개발 도구를 활용해 회신을 검토하고 카드뉴스를 만드는 기능을 추가했습니다.</p>
+   <p>시간이 흐른 뒤에는 함께 쓴 글과 사진을 중심으로 공간을 다시 엽니다.</p></div></div></div></div>
+     </section>
+     <a class="forward" href="#project/ax"><small>다음 프로젝트</small><strong>대외협력국AX</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
+    </div>
    </div>
+  </article></template><template id="case-ax"><article data-key="ax" data-kind="참가">
+   <div class="bar">
+    <nav class="case-nav" aria-label="프로젝트 상세">
+     <button data-jump="intro" aria-current="location">개요</button>
+     <button data-jump="process">작업 과정</button>
+     <button data-jump="result">결과</button>
+    </nav>
+    <button data-close aria-label="상세 닫기">닫기 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+   </div>
+   <div class="story">
+    <div class="story-intro" data-part="intro">
+     <div class="case-date">제휴 업무<span>2026.08 – 12</span></div>
+     <h2 id="project-title" tabindex="-1">대외협력국AX</h2>
+     <p class="summary">총학생회 대외협력국에서 기업별 제안서를 보내고 답장에 적힌 제휴 조건을 정리하는 Windows 프로그램입니다.</p>
+     <dl class="case-facts">
+      <dt>역할</dt><dd class="case-role">기업 제휴 실무 · 제안서 작성과 메일 발송 자동화</dd>
+      <dt>기술</dt><dd class="terms"><span>Python</span> <span>Gmail API</span> <span>PowerPoint</span> <span>Figma</span></dd>
+      <dt>참가</dt><dd class="outcome">SSU Coop Mailer로 숭실 AI 경진대회 참가</dd>
+     </dl>
+    </div>
+    <section class="case-credit">
+     <h3>맡은 일</h3>
+     <p class="contribution">기업마다 제안서 내용을 바꿔 메일로 보내는 작업을 자동화했습니다. 이후 AI 개발 도구를 활용해 회신을 검토하고 카드뉴스를 만드는 기능을 추가했습니다.</p>
+     <a class="deep case-link" href="https://github.com/tae-uk-k/ssu-coop-mailer" target="_blank" rel="noreferrer">초기 메일 발송 도구 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </section>
     <section class="viewer" aria-label="대외협력국AX 작업 자료" aria-roledescription="갤러리">
     <div class="legend">
-      <div class="photo-copy" aria-live="polite" aria-atomic="true"><div><b>01 / 04</b> <small>검수 화면</small></div><span>업무별 진입 메뉴와 검토 대기 항목</span></div>
+      <div class="photo-copy" aria-live="polite" aria-atomic="true"><div><b>01 / 04</b> <small>검수 화면</small></div><span>교신 이력과 협약서 검토</span></div>
       <div class="steps"><button data-expand aria-haspopup="dialog" aria-label="자료 확대" title="자료 확대"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M21 3l-7 7M3 14v7h7M3 21l7-7"/></svg></button>
        <button data-step="-1" aria-label="이전 자료"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></button><button data-step="1" aria-label="다음 자료"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></button></div>
     </div>
     <div class="screens">
      <button class="peek" data-step="-1" aria-label="이전 자료" tabindex="-1" hidden><img alt="" draggable="false"></button><button class="peek" data-step="1" aria-label="다음 자료" tabindex="-1" hidden><img alt="" draggable="false"></button>
-     <button data-zoom aria-haspopup="dialog" aria-label="업무별 진입 메뉴와 검토 대기 항목 확대"><img draggable="false" alt="업무별 진입 메뉴와 검토 대기 항목" src="media/ax-screen.png"></button>
+     <button data-zoom aria-haspopup="dialog" aria-label="교신 이력과 협약서 검토 확대"><img draggable="false" alt="교신 이력과 협약서 검토" src="media/ax-detail.webp"></button>
     </div>
-    <div class="strip" role="group" aria-label="자료 선택" ><button data-select="0" data-src="media/ax-screen.png" data-caption="업무별 진입 메뉴와 검토 대기 항목" data-kind="검수 화면" data-shape="wide" aria-label="1 / 4 · 검수 화면 · 업무별 진입 메뉴와 검토 대기 항목" aria-pressed="true" tabindex="0">
-      <img src="media/mini-ax-screen.webp" width="1280" height="800" alt="" draggable="false"></button><button data-select="1" data-src="media/ax-full.webp" data-caption="제휴 후보 목록과 상태별 필터" data-kind="검수 화면" data-shape="wide" aria-label="2 / 4 · 검수 화면 · 제휴 후보 목록과 상태별 필터" aria-pressed="false" tabindex="-1">
-      <img src="media/mini-ax-full.webp" width="2160" height="1438" alt="" draggable="false"></button><button data-select="2" data-src="media/ax-detail.webp" data-caption="교신 이력과 협약서 검토" data-kind="검수 화면" data-shape="wide" aria-label="3 / 4 · 검수 화면 · 교신 이력과 협약서 검토" aria-pressed="false" tabindex="-1">
-      <img src="media/mini-ax-detail.webp" width="2160" height="1393" alt="" draggable="false"></button><button data-select="3" data-src="media/ax-half.webp" data-caption="창을 절반으로 줄였을 때의 업무 홈" data-kind="검수 화면" data-shape="paper" aria-label="4 / 4 · 검수 화면 · 창을 절반으로 줄였을 때의 업무 홈" aria-pressed="false" tabindex="-1">
+    <div class="strip" role="group" aria-label="자료 선택" ><button data-select="0" data-src="media/ax-detail.webp" data-caption="교신 이력과 협약서 검토" data-kind="검수 화면" data-shape="wide" aria-label="1 / 4 · 검수 화면 · 교신 이력과 협약서 검토" aria-pressed="true" tabindex="0">
+      <img src="media/mini-ax-detail.webp" width="2160" height="1393" alt="" draggable="false"></button><button data-select="1" data-src="media/ax-screen.png" data-caption="업무별 진입 메뉴와 검토 대기 항목" data-kind="검수 화면" data-shape="wide" aria-label="2 / 4 · 검수 화면 · 업무별 진입 메뉴와 검토 대기 항목" aria-pressed="false" tabindex="-1">
+      <img src="media/mini-ax-screen.webp" width="1280" height="800" alt="" draggable="false"></button><button data-select="2" data-src="media/ax-full.webp" data-caption="제휴 후보 목록과 상태별 필터" data-kind="검수 화면" data-shape="wide" aria-label="3 / 4 · 검수 화면 · 제휴 후보 목록과 상태별 필터" aria-pressed="false" tabindex="-1">
+      <img src="media/mini-ax-full.webp" width="2160" height="1438" alt="" draggable="false"></button><button data-select="3" data-src="media/ax-half.webp" data-caption="창을 절반으로 줄였을 때의 업무 홈" data-kind="검수 화면" data-shape="paper" aria-label="4 / 4 · 검수 화면 · 창을 절반으로 줄였을 때의 업무 홈" aria-pressed="false" tabindex="-1">
       <img src="media/mini-ax-half.webp" width="1440" height="1704" alt="" draggable="false"></button></div>
    </section>
     <div class="story-body">
-
-    <h3>기업의 답장에 섞여 온 학생회 제안서</h3><p>메일을 잘 받았다는 짧은 회신이 제휴 의사가 있다는 뜻으로 분류됐습니다. 답장 아래에 인용된 학생회 제안서까지 프로그램이 함께 읽은 탓입니다.</p><p>인용문을 걷어 내고 기업이 새로 쓴 부분만 분석하도록 고쳤습니다. 담당자는 각 조건이 적힌 문장을 직접 확인한 뒤 제휴 기록에 반영합니다.</p>
-    <div class="demo"><small>동작 예시</small><h3>제휴 회신 분류 기준</h3>
+     <section class="case-row" data-part="process">
+      <h3 tabindex="-1">작업 과정</h3>
+      <div class="case-text"><h4>회신에서 원래 제안서를 제외한 이유</h4>
+       <p>메일을 잘 받았다는 짧은 회신이 제휴 의사가 있다는 뜻으로 분류됐습니다. 답장 아래에 인용된 학생회 제안서까지 프로그램이 함께 읽은 탓입니다.</p><p>인용문을 걷어 내고 기업이 새로 쓴 부분만 분석하도록 고쳤습니다. 담당자는 각 조건이 적힌 문장을 직접 확인한 뒤 제휴 기록에 반영합니다.</p>
+      </div>
+     </section>
+     <section class="case-row" data-part="result">
+      <h3 tabindex="-1">대회와 후속 개발</h3>
+      <div class="case-text"><p>첫 버전인 SSU Coop Mailer로 숭실 AI 경진대회에 참가했습니다. 지금은 확정한 제휴 내용으로 카드뉴스를 만들어 Figma에서 편집할 수 있습니다.</p><div class="demo"><small>동작 예시</small><h3>제휴 회신 분류 기준</h3>
    <div class="options"><button aria-pressed="true">수신 확인</button><button aria-pressed="false">진행 의사</button></div>
    <div aria-live="polite"><div class="answer" >
    <b>제안서 잘 받았습니다.</b>
@@ -378,33 +487,49 @@
    <p>수신 확인만 했으므로 후보에서 제외합니다.</p></div><div class="answer" hidden>
    <b>말씀하신 조건으로 진행하겠습니다.</b>
    <blockquote>이전 메일 · 총학생회<br>재학생 대상 제휴를 제안드립니다.</blockquote>
-   <p>진행 의사를 보였습니다. 담당자가 원문을 검토할 후보로 남깁니다.</p></div></div></div>
-    <h3>대회 참가와 후속 개발</h3><p>첫 버전인 SSU Coop Mailer로 숭실 AI 경진대회에 참가했습니다. 지금은 확정한 제휴 내용으로 카드뉴스를 만들어 Figma에서 편집할 수 있습니다.</p>
-    <a class="deep" href="https://github.com/tae-uk-k/ssu-coop-mailer" target="_blank" rel="noreferrer">초기 메일 발송 도구 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-    <a class="forward" href="#project/moa"><small>다음 프로젝트</small><strong>MOA</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
-    </div></div></article></template><template id="case-moa"><article data-key="moa" data-kind="개발">
-    <div class="bar"><span>단체 식사 예약 &nbsp; / &nbsp; 2026.07 – 현재</span><button data-close aria-label="상세 닫기"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
-    <div class="story">
-    <div class="story-intro">
-    <h2 id="project-title">MOA</h2>
-    <p class="outcome">단체 예약 서비스 개발 중</p>
-    <p class="summary">모임을 준비하는 사람은 여러 식당에 한 번에 예약을 문의하고, 식당은 테이블별로 주문을 받을 수 있습니다.</p>
-    <dl class="case-facts"><dt>역할</dt><dd class="case-role">예약 문의와 테이블 주문 API 개발</dd><dt>기술</dt><dd class="terms"><span>Java 21</span> <span>Spring Boot</span> <span>PostgreSQL</span></dd></dl>
-    <p class="contribution"><b>담당 업무</b>AI 코딩 도구를 활용해 예약 문의와 테이블 주문 API를 개발했습니다. 메뉴판을 나중에 수정해도 주문 내역에는 주문 당시의 메뉴 이름과 가격이 남습니다.</p>
+   <p>진행 의사를 보였습니다. 담당자가 원문을 검토할 후보로 남깁니다.</p></div></div></div></div>
+     </section>
+     <a class="forward" href="#project/moa"><small>다음 프로젝트</small><strong>MOA</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
+    </div>
    </div>
+  </article></template><template id="case-moa"><article data-key="moa" data-kind="개발">
+   <div class="bar">
+    <nav class="case-nav" aria-label="프로젝트 상세">
+     <button data-jump="intro" aria-current="location">개요</button>
+     <button data-jump="process">작업 과정</button>
+     <button data-jump="result">결과</button>
+    </nav>
+    <button data-close aria-label="상세 닫기">닫기 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+   </div>
+   <div class="story">
+    <div class="story-intro" data-part="intro">
+     <div class="case-date">단체 식사 예약<span>2026.07 – 현재</span></div>
+     <h2 id="project-title" tabindex="-1">MOA</h2>
+     <p class="summary">모임을 준비하는 사람은 여러 식당에 한 번에 예약을 문의하고, 식당은 테이블별로 주문을 받을 수 있습니다.</p>
+     <dl class="case-facts">
+      <dt>역할</dt><dd class="case-role">예약 문의와 테이블 주문 API 개발</dd>
+      <dt>기술</dt><dd class="terms"><span>Java 21</span> <span>Spring Boot</span> <span>PostgreSQL</span></dd>
+      <dt>상태</dt><dd class="outcome">단체 예약 서비스 개발 중</dd>
+     </dl>
+    </div>
+    <section class="case-credit">
+     <h3>맡은 일</h3>
+     <p class="contribution">AI 코딩 도구를 활용해 예약 문의와 테이블 주문 API를 개발했습니다. 메뉴판을 나중에 수정해도 주문 내역에는 주문 당시의 메뉴 이름과 가격이 남습니다.</p>
+
+    </section>
     <section class="viewer" aria-label="MOA 작업 자료" aria-roledescription="갤러리">
     <div class="legend">
-      <div class="photo-copy" aria-live="polite" aria-atomic="true"><div><b>01 / 08</b> <small>팀 Figma</small></div><span>단체 예약 서비스 MOA</span></div>
+      <div class="photo-copy" aria-live="polite" aria-atomic="true"><div><b>01 / 08</b> <small>앱 시연</small></div><span>두 식당에 보낸 예약 문의와 답변 대기 상태</span></div>
       <div class="steps"><button data-expand aria-haspopup="dialog" aria-label="자료 확대" title="자료 확대"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M21 3l-7 7M3 14v7h7M3 21l7-7"/></svg></button>
        <button data-step="-1" aria-label="이전 자료"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></button><button data-step="1" aria-label="다음 자료"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></button></div>
     </div>
     <div class="screens">
      <button class="peek" data-step="-1" aria-label="이전 자료" tabindex="-1" hidden><img alt="" draggable="false"></button><button class="peek" data-step="1" aria-label="다음 자료" tabindex="-1" hidden><img alt="" draggable="false"></button>
-     <button data-zoom aria-haspopup="dialog" aria-label="단체 예약 서비스 MOA 확대"><img draggable="false" alt="단체 예약 서비스 MOA" src="media/moa-key-2704-18238.webp"></button>
+     <button data-zoom aria-haspopup="dialog" aria-label="두 식당에 보낸 예약 문의와 답변 대기 상태 확대"><img draggable="false" alt="두 식당에 보낸 예약 문의와 답변 대기 상태" src="media/moa-pending.webp"></button>
     </div>
-    <div class="strip" role="group" aria-label="자료 선택" ><button data-select="0" data-src="media/moa-key-2704-18238.webp" data-caption="단체 예약 서비스 MOA" data-kind="팀 Figma" data-shape="wide" aria-label="1 / 8 · 팀 Figma · 단체 예약 서비스 MOA" aria-pressed="true" tabindex="0">
-      <img src="media/mini-moa-key-2704-18238.webp" width="2410" height="1004" alt="" draggable="false"></button><button data-select="1" data-src="media/moa-pending.webp" data-caption="두 식당에 보낸 예약 문의와 답변 대기 상태" data-kind="앱 시연" data-shape="phone" aria-label="2 / 8 · 앱 시연 · 두 식당에 보낸 예약 문의와 답변 대기 상태" aria-pressed="false" tabindex="-1">
-      <img src="media/mini-moa-pending.webp" width="1080" height="2340" alt="" draggable="false"></button><button data-select="2" data-src="media/moa-answer.webp" data-caption="먼저 답한 식당의 가능 여부와 선택 버튼" data-kind="앱 시연" data-shape="phone" aria-label="3 / 8 · 앱 시연 · 먼저 답한 식당의 가능 여부와 선택 버튼" aria-pressed="false" tabindex="-1">
+    <div class="strip" role="group" aria-label="자료 선택" ><button data-select="0" data-src="media/moa-pending.webp" data-caption="두 식당에 보낸 예약 문의와 답변 대기 상태" data-kind="앱 시연" data-shape="phone" aria-label="1 / 8 · 앱 시연 · 두 식당에 보낸 예약 문의와 답변 대기 상태" aria-pressed="true" tabindex="0">
+      <img src="media/mini-moa-pending.webp" width="1080" height="2340" alt="" draggable="false"></button><button data-select="1" data-src="media/moa-key-2704-18238.webp" data-caption="단체 예약 서비스 MOA" data-kind="팀 Figma" data-shape="wide" aria-label="2 / 8 · 팀 Figma · 단체 예약 서비스 MOA" aria-pressed="false" tabindex="-1">
+      <img src="media/mini-moa-key-2704-18238.webp" width="2410" height="1004" alt="" draggable="false"></button><button data-select="2" data-src="media/moa-answer.webp" data-caption="먼저 답한 식당의 가능 여부와 선택 버튼" data-kind="앱 시연" data-shape="phone" aria-label="3 / 8 · 앱 시연 · 먼저 답한 식당의 가능 여부와 선택 버튼" aria-pressed="false" tabindex="-1">
       <img src="media/mini-moa-answer.webp" width="1080" height="2340" alt="" draggable="false"></button><button data-select="3" data-src="media/moa-confirmed.webp" data-caption="예약이 확정된 식당과 답변을 기다리는 식당" data-kind="앱 시연" data-shape="phone" aria-label="4 / 8 · 앱 시연 · 예약이 확정된 식당과 답변을 기다리는 식당" aria-pressed="false" tabindex="-1">
       <img src="media/mini-moa-confirmed.webp" width="1080" height="2340" alt="" draggable="false"></button><button data-select="4" data-src="media/moa-orders.webp" data-caption="테이블별 주문 내역과 금액" data-kind="앱 시연" data-shape="phone" aria-label="5 / 8 · 앱 시연 · 테이블별 주문 내역과 금액" aria-pressed="false" tabindex="-1">
       <img src="media/mini-moa-orders.webp" width="1080" height="2340" alt="" draggable="false"></button><button data-select="5" data-src="media/moa-form-1741-25431.webp" data-caption="여러 식당을 선택하는 문의 작성 화면" data-kind="팀 Figma" data-shape="phone" aria-label="6 / 8 · 팀 Figma · 여러 식당을 선택하는 문의 작성 화면" aria-pressed="false" tabindex="-1">
@@ -413,93 +538,143 @@
       <img src="media/mini-moa-example.webp" width="1280" height="800" alt="" draggable="false"></button></div>
    </section>
     <div class="story-body">
-
-    <h3>세 곳 중 한 곳에 이미 문의했다면</h3><p>식당 세 곳을 골랐는데 그중 한 곳에 이미 문의한 적이 있으면 요청 전체가 거절됐습니다. 나머지 두 곳에도 문의가 가지 않았습니다.</p><p>모임과 식당을 한 쌍으로 묶어 이전 문의가 있는지 확인하도록 바꿨습니다. 기존 문의는 같은 ID를 돌려주고 나머지 두 건만 새로 만듭니다. 결과는 처음 식당을 고른 순서대로 보여 줍니다.</p>
-    <div class="demo simulation booking">
+     <section class="case-row" data-part="process">
+      <h3 tabindex="-1">작업 과정</h3>
+      <div class="case-text"><h4>이미 문의한 식당을 다시 선택했을 때</h4>
+       <p>식당 세 곳을 골랐는데 그중 한 곳에 이미 문의한 적이 있으면 요청 전체가 거절됐습니다. 나머지 두 곳에도 문의가 가지 않았습니다.</p><p>모임과 식당을 한 쌍으로 묶어 이전 문의가 있는지 확인하도록 바꿨습니다. 기존 문의는 같은 ID를 돌려주고 나머지 두 건만 새로 만듭니다. 결과는 처음 식당을 고른 순서대로 보여 줍니다.</p>
+      </div>
+     </section>
+     <section class="case-row" data-part="result">
+      <h3 tabindex="-1">테스트</h3>
+      <div class="case-text"><p>기존 문의와 새 문의가 섞인 경우, 전부 중복인 경우, 후보에 없는 식당을 넣은 경우, 같은 식당을 두 번 넣은 경우를 각각 테스트했습니다.</p><div class="demo simulation booking">
      <small>예약 API 시연 · 가상 식당</small><h3>중복 문의 처리</h3>
      <p>이미 A에 예약을 문의했습니다. 다시 문의할 식당을 고르세요.</p>
      <div class="restaurants" role="group" aria-label="문의할 식당 선택">
      <button data-choice="A" aria-pressed="true">식당 A</button><button data-choice="B" aria-pressed="true">식당 B</button><button data-choice="C" aria-pressed="false">식당 C</button></div>
      <div class="demo-actions"><button class="run">문의하기</button><button class="restart">초기화</button></div>
      <div class="booking-reply" aria-live="polite" aria-atomic="true"></div>
+   </div></div>
+     </section>
+     <a class="forward" href="#project/jobcoach"><small>다음 프로젝트</small><strong>병영잡코치</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
+    </div>
    </div>
-    <h3>테스트</h3><p>기존 문의와 새 문의가 섞인 경우, 전부 중복인 경우, 후보에 없는 식당을 넣은 경우, 같은 식당을 두 번 넣은 경우를 각각 테스트했습니다.</p>
-
-    <a class="forward" href="#project/jobcoach"><small>다음 프로젝트</small><strong>병영잡코치</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
-    </div></div></article></template><template id="case-jobcoach"><article data-key="jobcoach" data-kind="사업">
-    <div class="bar"><span>진로 상담 &nbsp; / &nbsp; 2026.06 – 현재</span><button data-close aria-label="상세 닫기"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
-    <div class="story">
-    <div class="story-intro">
-    <h2 id="project-title">병영잡코치</h2>
-    <p class="outcome">창업 · 대표로 운영 중</p>
-    <p class="summary">장병이 전역 후 진로를 AI와 상담하고 이수 확인서를 발급받는 서비스입니다.</p>
-    <dl class="case-facts"><dt>역할</dt><dd class="case-role">대표 · 사업 운영과 백엔드 개발</dd><dt>기술</dt><dd class="terms"><span>Java 21</span> <span>Spring Boot</span> <span>PostgreSQL</span> <span>OAuth2</span> <span>JWT</span> <span>React</span></dd></dl>
-    <p class="contribution"><b>담당 업무</b>사업을 운영하며 백엔드를 개발합니다. 결제 서비스 도입과 심사를 맡았고, 결제 시점을 바꾸면서 기존 상담 기록을 처리하는 서버 코드도 수정했습니다.</p>
+  </article></template><template id="case-jobcoach"><article data-key="jobcoach" data-kind="사업">
+   <div class="bar">
+    <nav class="case-nav" aria-label="프로젝트 상세">
+     <button data-jump="intro" aria-current="location">개요</button>
+     <button data-jump="process">작업 과정</button>
+     <button data-jump="result">결과</button>
+    </nav>
+    <button data-close aria-label="상세 닫기">닫기 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
    </div>
+   <div class="story">
+    <div class="story-intro" data-part="intro">
+     <div class="case-date">진로 상담<span>2026.06 – 현재</span></div>
+     <h2 id="project-title" tabindex="-1">병영잡코치</h2>
+     <p class="summary">장병이 전역 후 진로를 AI와 상담하고 이수 확인서를 발급받는 서비스입니다.</p>
+     <dl class="case-facts">
+      <dt>역할</dt><dd class="case-role">대표 · 사업 운영과 백엔드 개발</dd>
+      <dt>기술</dt><dd class="terms"><span>Java 21</span> <span>Spring Boot</span> <span>PostgreSQL</span> <span>OAuth2</span> <span>JWT</span> <span>React</span></dd>
+      <dt>사업</dt><dd class="outcome">창업 · 대표로 운영 중</dd>
+     </dl>
+    </div>
+    <section class="case-credit">
+     <h3>맡은 일</h3>
+     <p class="contribution">사업을 운영하며 백엔드를 개발합니다. 결제 서비스 도입과 심사를 맡았고, 결제 시점을 바꾸면서 기존 상담 기록을 처리하는 서버 코드도 수정했습니다.</p>
+     <a class="deep case-link" href="https://armycoach.co.kr/" target="_blank" rel="noreferrer">병영잡코치 서비스 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </section>
     <section class="viewer" aria-label="병영잡코치 작업 자료" aria-roledescription="갤러리">
     <div class="legend">
-      <div class="photo-copy" aria-live="polite" aria-atomic="true"><div><b>01 / 08</b> <small>가상 상담</small></div><span>상담 내용에 맞춘 주간 실천 계획</span></div>
+      <div class="photo-copy" aria-live="polite" aria-atomic="true"><div><b>01 / 08</b> <small>둘러보기</small></div><span>상담 이력과 확인서 보관함</span></div>
       <div class="steps"><button data-expand aria-haspopup="dialog" aria-label="자료 확대" title="자료 확대"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M21 3l-7 7M3 14v7h7M3 21l7-7"/></svg></button>
        <button data-step="-1" aria-label="이전 자료"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></button><button data-step="1" aria-label="다음 자료"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></button></div>
     </div>
     <div class="screens">
      <button class="peek" data-step="-1" aria-label="이전 자료" tabindex="-1" hidden><img alt="" draggable="false"></button><button class="peek" data-step="1" aria-label="다음 자료" tabindex="-1" hidden><img alt="" draggable="false"></button>
-     <button data-zoom aria-haspopup="dialog" aria-label="상담 내용에 맞춘 주간 실천 계획 확대"><img draggable="false" alt="상담 내용에 맞춘 주간 실천 계획" src="media/job-clean.webp"></button>
+     <button data-zoom aria-haspopup="dialog" aria-label="상담 이력과 확인서 보관함 확대"><img draggable="false" alt="상담 이력과 확인서 보관함" src="media/job-record.webp"></button>
     </div>
-    <div class="strip" role="group" aria-label="자료 선택" ><button data-select="0" data-src="media/job-clean.webp" data-caption="상담 내용에 맞춘 주간 실천 계획" data-kind="가상 상담" data-shape="paper" aria-label="1 / 8 · 가상 상담 · 상담 내용에 맞춘 주간 실천 계획" aria-pressed="true" tabindex="0">
-      <img src="media/mini-job-clean.webp" width="641" height="884" alt="" draggable="false"></button><button data-select="1" data-src="media/job-mobile.webp" data-caption="모바일에서 이어 가는 진로 상담" data-kind="가상 상담" data-shape="phone" aria-label="2 / 8 · 가상 상담 · 모바일에서 이어 가는 진로 상담" aria-pressed="false" tabindex="-1">
-      <img src="media/mini-job-mobile.webp" width="390" height="844" alt="" draggable="false"></button><button data-select="2" data-src="media/job-intake.webp" data-caption="희망 진로와 상담 조건을 묻는 사전 설문" data-kind="둘러보기" data-shape="paper" aria-label="3 / 8 · 둘러보기 · 희망 진로와 상담 조건을 묻는 사전 설문" aria-pressed="false" tabindex="-1">
-      <img src="media/mini-job-intake.webp" width="1440" height="1950" alt="" draggable="false"></button><button data-select="3" data-src="media/job-report.webp" data-caption="진로 상담 보고서와 추천 직무" data-kind="둘러보기" data-shape="wide" aria-label="4 / 8 · 둘러보기 · 진로 상담 보고서와 추천 직무" aria-pressed="false" tabindex="-1">
-      <img src="media/mini-job-report.webp" width="1440" height="1394" alt="" draggable="false"></button><button data-select="4" data-src="media/job-record.webp" data-caption="상담 이력과 확인서 보관함" data-kind="둘러보기" data-shape="wide" aria-label="5 / 8 · 둘러보기 · 상담 이력과 확인서 보관함" aria-pressed="false" tabindex="-1">
-      <img src="media/mini-job-record.webp" width="1440" height="900" alt="" draggable="false"></button><button data-select="5" data-src="media/job-splash.webp" data-caption="진로 상담과 확인서 발급 안내 페이지" data-kind="서비스 화면" data-shape="phone" aria-label="6 / 8 · 서비스 화면 · 진로 상담과 확인서 발급 안내 페이지" aria-pressed="false" tabindex="-1">
+    <div class="strip" role="group" aria-label="자료 선택" ><button data-select="0" data-src="media/job-record.webp" data-caption="상담 이력과 확인서 보관함" data-kind="둘러보기" data-shape="wide" aria-label="1 / 8 · 둘러보기 · 상담 이력과 확인서 보관함" aria-pressed="true" tabindex="0">
+      <img src="media/mini-job-record.webp" width="1440" height="900" alt="" draggable="false"></button><button data-select="1" data-src="media/job-clean.webp" data-caption="상담 내용에 맞춘 주간 실천 계획" data-kind="가상 상담" data-shape="paper" aria-label="2 / 8 · 가상 상담 · 상담 내용에 맞춘 주간 실천 계획" aria-pressed="false" tabindex="-1">
+      <img src="media/mini-job-clean.webp" width="641" height="884" alt="" draggable="false"></button><button data-select="2" data-src="media/job-mobile.webp" data-caption="모바일에서 이어 가는 진로 상담" data-kind="가상 상담" data-shape="phone" aria-label="3 / 8 · 가상 상담 · 모바일에서 이어 가는 진로 상담" aria-pressed="false" tabindex="-1">
+      <img src="media/mini-job-mobile.webp" width="390" height="844" alt="" draggable="false"></button><button data-select="3" data-src="media/job-intake.webp" data-caption="희망 진로와 상담 조건을 묻는 사전 설문" data-kind="둘러보기" data-shape="paper" aria-label="4 / 8 · 둘러보기 · 희망 진로와 상담 조건을 묻는 사전 설문" aria-pressed="false" tabindex="-1">
+      <img src="media/mini-job-intake.webp" width="1440" height="1950" alt="" draggable="false"></button><button data-select="4" data-src="media/job-report.webp" data-caption="진로 상담 보고서와 추천 직무" data-kind="둘러보기" data-shape="wide" aria-label="5 / 8 · 둘러보기 · 진로 상담 보고서와 추천 직무" aria-pressed="false" tabindex="-1">
+      <img src="media/mini-job-report.webp" width="1440" height="1394" alt="" draggable="false"></button><button data-select="5" data-src="media/job-splash.webp" data-caption="진로 상담과 확인서 발급 안내 페이지" data-kind="서비스 화면" data-shape="phone" aria-label="6 / 8 · 서비스 화면 · 진로 상담과 확인서 발급 안내 페이지" aria-pressed="false" tabindex="-1">
       <img src="media/mini-job-splash.webp" width="1440" height="3656" alt="" draggable="false"></button><button data-select="6" data-src="media/job-payment.jpg" data-caption="상담 이용권과 결제 금액 확인" data-kind="테스트 결제" data-shape="wide" aria-label="7 / 8 · 테스트 결제 · 상담 이용권과 결제 금액 확인" aria-pressed="false" tabindex="-1">
       <img src="media/mini-job-payment.webp" width="1440" height="900" alt="" draggable="false"></button><button data-select="7" data-src="media/job-sample.png" data-caption="시연용 상담 정보로 발급한 확인서" data-kind="견본" data-shape="paper" aria-label="8 / 8 · 견본 · 시연용 상담 정보로 발급한 확인서" aria-pressed="false" tabindex="-1">
       <img src="media/mini-job-sample.webp" width="1241" height="1754" alt="" draggable="false"></button></div>
    </section>
     <div class="story-body">
-
-    <h3>이미 상담을 마친 사람은 어떻게 결제할까</h3><p>처음에는 상담을 마치고 확인서를 받을 때 결제했습니다. 상담 전에 결제하는 방식으로 바꾸면서, 이미 상담을 마치고 결제만 남은 회원에게는 별도의 절차가 필요했습니다.</p><p>서버가 상담마다 진행 상태와 결제 이력을 확인합니다. 변경 전에 상담을 마치고 아직 결제하지 않은 회원은 기존 기록에서 바로 결제할 수 있습니다. 새 상담은 결제 후에 시작합니다.</p>
-    <div class="demo simulation consult">
+     <section class="case-row" data-part="process">
+      <h3 tabindex="-1">작업 과정</h3>
+      <div class="case-text"><h4>결제 방식이 바뀌기 전에 끝난 상담은 어떻게 할까</h4>
+       <p>처음에는 상담을 마치고 확인서를 받을 때 결제했습니다. 상담 전에 결제하는 방식으로 바꾸면서, 이미 상담을 마치고 결제만 남은 회원에게는 별도의 절차가 필요했습니다.</p><p>서버가 상담마다 진행 상태와 결제 이력을 확인합니다. 변경 전에 상담을 마치고 아직 결제하지 않은 회원은 기존 기록에서 바로 결제할 수 있습니다. 새 상담은 결제 후에 시작합니다.</p>
+      </div>
+     </section>
+     <section class="case-row" data-part="result">
+      <h3 tabindex="-1">운영과 검증</h3>
+      <div class="case-text"><p>기존 상담 기록은 그대로 남겼습니다. 결제하지 않았거나 결제를 취소한 경우에는 확인서를 열거나 내려받을 수 없는지 회귀 테스트로 확인했습니다.</p><div class="demo simulation consult">
      <small>상담 기록 시연 · 가상 회원</small><h3>상담 이력별 결제 절차</h3>
      <div class="options" role="group" aria-label="상담 기록 선택"><button aria-pressed="true">새 상담</button><button aria-pressed="false">기존 상담</button><button aria-pressed="false">결제 취소</button></div>
      <div class="account" aria-live="polite"></div>
      <div class="demo-actions"><button class="run"></button><button class="restart">처음으로</button></div>
+   </div></div>
+     </section>
+     <a class="forward" href="#project/seoul"><small>다음 프로젝트</small><strong>서울시 노인 복지시설 접근성</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
+    </div>
    </div>
-    <h3>운영 및 검증</h3><p>기존 상담 기록은 그대로 남겼습니다. 결제하지 않았거나 결제를 취소한 경우에는 확인서를 열거나 내려받을 수 없는지 회귀 테스트로 확인했습니다.</p>
-    <a class="deep" href="https://armycoach.co.kr/" target="_blank" rel="noreferrer">병영잡코치 서비스 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-    <a class="forward" href="#project/seoul"><small>다음 프로젝트</small><strong>서울시 노인 복지시설 접근성</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
-    </div></div></article></template><template id="case-seoul"><article data-key="seoul" data-kind="분석">
-    <div class="bar"><span>복지시설 접근성 &nbsp; / &nbsp; 2026.05 – 06</span><button data-close aria-label="상세 닫기"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
-    <div class="story">
-    <div class="story-intro">
-    <h2 id="project-title">서울시 노인 복지시설 접근성</h2>
-    <p class="outcome">분석 보고서와 지도 공개</p>
-    <p class="summary">서울을 가로세로 250m의 격자로 나누고 고령 생활인구가 많은 곳에서 노인복지관까지 가기 쉬운지 살펴봤습니다.</p>
-    <dl class="case-facts"><dt>역할</dt><dd class="case-role">접근성 지표 설계 · 공간 분석 · 지도 제작</dd><dt>기술</dt><dd class="terms"><span>Python</span> <span>GeoPandas</span> <span>scikit-learn</span> <span>PCA</span> <span>OLS</span> <span>DBSCAN</span></dd></dl>
-    <p class="contribution"><b>담당 업무</b>각 격자에서 복지관과 지하철역까지의 거리, 주변 버스 정류소 수를 바탕으로 접근성 지표를 만들었습니다.</p>
+  </article></template><template id="case-seoul"><article data-key="seoul" data-kind="분석">
+   <div class="bar">
+    <nav class="case-nav" aria-label="프로젝트 상세">
+     <button data-jump="intro" aria-current="location">개요</button>
+     <button data-jump="process">작업 과정</button>
+     <button data-jump="result">결과</button>
+    </nav>
+    <button data-close aria-label="상세 닫기">닫기 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
    </div>
+   <div class="story">
+    <div class="story-intro" data-part="intro">
+     <div class="case-date">복지시설 접근성<span>2026.05 – 06</span></div>
+     <h2 id="project-title" tabindex="-1">서울시 노인 복지시설 접근성</h2>
+     <p class="summary">서울을 가로세로 250m의 격자로 나누고 고령 생활인구가 많은 곳에서 노인복지관까지 가기 쉬운지 살펴봤습니다.</p>
+     <dl class="case-facts">
+      <dt>역할</dt><dd class="case-role">접근성 지표 설계 · 공간 분석 · 지도 제작</dd>
+      <dt>기술</dt><dd class="terms"><span>Python</span> <span>GeoPandas</span> <span>scikit-learn</span> <span>PCA</span> <span>OLS</span> <span>DBSCAN</span></dd>
+      <dt>공개</dt><dd class="outcome">분석 보고서와 지도 공개</dd>
+     </dl>
+    </div>
+    <section class="case-credit">
+     <h3>맡은 일</h3>
+     <p class="contribution">각 격자에서 복지관과 지하철역까지의 거리, 주변 버스 정류소 수를 바탕으로 접근성 지표를 만들었습니다.</p>
+     <a class="deep case-link" href="https://github.com/tae-uk-k/seoul-elderly-welfare-access" target="_blank" rel="noreferrer">분석 자료와 코드 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </section>
     <section class="viewer" aria-label="서울시 노인 복지시설 접근성 작업 자료" aria-roledescription="갤러리">
     <div class="legend">
-      <div class="photo-copy" aria-live="polite" aria-atomic="true"><div><b>01 / 06</b> <small>분석 지도</small></div><span>서울시 격자별 복지시설 접근성 잔차</span></div>
+      <div class="photo-copy" aria-live="polite" aria-atomic="true"><div><b>01 / 06</b> <small>분석 지도</small></div><span>회귀 잔차와 DBSCAN으로 찾은 취약 후보 격자</span></div>
       <div class="steps"><button data-expand aria-haspopup="dialog" aria-label="자료 확대" title="자료 확대"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M21 3l-7 7M3 14v7h7M3 21l7-7"/></svg></button>
        <button data-step="-1" aria-label="이전 자료"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></button><button data-step="1" aria-label="다음 자료"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></button></div>
     </div>
     <div class="screens">
      <button class="peek" data-step="-1" aria-label="이전 자료" tabindex="-1" hidden><img alt="" draggable="false"></button><button class="peek" data-step="1" aria-label="다음 자료" tabindex="-1" hidden><img alt="" draggable="false"></button>
-     <button data-zoom aria-haspopup="dialog" aria-label="서울시 격자별 복지시설 접근성 잔차 확대"><img draggable="false" alt="서울시 격자별 복지시설 접근성 잔차" src="media/seoul-residual.png"></button>
+     <button data-zoom aria-haspopup="dialog" aria-label="회귀 잔차와 DBSCAN으로 찾은 취약 후보 격자 확대"><img draggable="false" alt="회귀 잔차와 DBSCAN으로 찾은 취약 후보 격자" src="media/seoul-zones.png"></button>
     </div>
-    <div class="strip" role="group" aria-label="자료 선택" ><button data-select="0" data-src="media/seoul-residual.png" data-caption="서울시 격자별 복지시설 접근성 잔차" data-kind="분석 지도" data-shape="wide" aria-label="1 / 6 · 분석 지도 · 서울시 격자별 복지시설 접근성 잔차" aria-pressed="true" tabindex="0">
-      <img src="media/mini-seoul-residual.webp" width="3600" height="3000" alt="" draggable="false"></button><button data-select="1" data-src="media/seoul-outlier.webp" data-caption="예측값과 관측값의 차이 및 이상치" data-kind="회귀 분석" data-shape="wide" aria-label="2 / 6 · 회귀 분석 · 예측값과 관측값의 차이 및 이상치" aria-pressed="false" tabindex="-1">
-      <img src="media/mini-seoul-outlier.webp" width="2160" height="978" alt="" draggable="false"></button><button data-select="2" data-src="media/seoul-hist.webp" data-caption="표준화 잔차 분포와 −2 표준편차 기준선" data-kind="회귀 분석" data-shape="wide" aria-label="3 / 6 · 회귀 분석 · 표준화 잔차 분포와 −2 표준편차 기준선" aria-pressed="false" tabindex="-1">
-      <img src="media/mini-seoul-hist.webp" width="2160" height="1296" alt="" draggable="false"></button><button data-select="3" data-src="media/seoul-compare.webp" data-caption="회귀 잔차와 휴리스틱 기준으로 찾은 후보지 비교" data-kind="분석 지도" data-shape="wide" aria-label="4 / 6 · 분석 지도 · 회귀 잔차와 휴리스틱 기준으로 찾은 후보지 비교" aria-pressed="false" tabindex="-1">
-      <img src="media/mini-seoul-compare.webp" width="2160" height="1800" alt="" draggable="false"></button><button data-select="4" data-src="media/seoul-zones.png" data-caption="회귀 잔차와 DBSCAN으로 찾은 취약 후보 격자" data-kind="분석 지도" data-shape="wide" aria-label="5 / 6 · 분석 지도 · 회귀 잔차와 DBSCAN으로 찾은 취약 후보 격자" aria-pressed="false" tabindex="-1">
-      <img src="media/mini-seoul-zones.webp" width="3600" height="3000" alt="" draggable="false"></button><button data-select="5" data-src="media/seoul-dbscan.webp" data-caption="DBSCAN 밀도 기반 군집과 이상치" data-kind="분석 지도" data-shape="wide" aria-label="6 / 6 · 분석 지도 · DBSCAN 밀도 기반 군집과 이상치" aria-pressed="false" tabindex="-1">
+    <div class="strip" role="group" aria-label="자료 선택" ><button data-select="0" data-src="media/seoul-zones.png" data-caption="회귀 잔차와 DBSCAN으로 찾은 취약 후보 격자" data-kind="분석 지도" data-shape="wide" aria-label="1 / 6 · 분석 지도 · 회귀 잔차와 DBSCAN으로 찾은 취약 후보 격자" aria-pressed="true" tabindex="0">
+      <img src="media/mini-seoul-zones.webp" width="3600" height="3000" alt="" draggable="false"></button><button data-select="1" data-src="media/seoul-residual.png" data-caption="서울시 격자별 복지시설 접근성 잔차" data-kind="분석 지도" data-shape="wide" aria-label="2 / 6 · 분석 지도 · 서울시 격자별 복지시설 접근성 잔차" aria-pressed="false" tabindex="-1">
+      <img src="media/mini-seoul-residual.webp" width="3600" height="3000" alt="" draggable="false"></button><button data-select="2" data-src="media/seoul-outlier.webp" data-caption="예측값과 관측값의 차이 및 이상치" data-kind="회귀 분석" data-shape="wide" aria-label="3 / 6 · 회귀 분석 · 예측값과 관측값의 차이 및 이상치" aria-pressed="false" tabindex="-1">
+      <img src="media/mini-seoul-outlier.webp" width="2160" height="978" alt="" draggable="false"></button><button data-select="3" data-src="media/seoul-hist.webp" data-caption="표준화 잔차 분포와 −2 표준편차 기준선" data-kind="회귀 분석" data-shape="wide" aria-label="4 / 6 · 회귀 분석 · 표준화 잔차 분포와 −2 표준편차 기준선" aria-pressed="false" tabindex="-1">
+      <img src="media/mini-seoul-hist.webp" width="2160" height="1296" alt="" draggable="false"></button><button data-select="4" data-src="media/seoul-compare.webp" data-caption="회귀 잔차와 휴리스틱 기준으로 찾은 후보지 비교" data-kind="분석 지도" data-shape="wide" aria-label="5 / 6 · 분석 지도 · 회귀 잔차와 휴리스틱 기준으로 찾은 후보지 비교" aria-pressed="false" tabindex="-1">
+      <img src="media/mini-seoul-compare.webp" width="2160" height="1800" alt="" draggable="false"></button><button data-select="5" data-src="media/seoul-dbscan.webp" data-caption="DBSCAN 밀도 기반 군집과 이상치" data-kind="분석 지도" data-shape="wide" aria-label="6 / 6 · 분석 지도 · DBSCAN 밀도 기반 군집과 이상치" aria-pressed="false" tabindex="-1">
       <img src="media/mini-seoul-dbscan.webp" width="2160" height="1800" alt="" draggable="false"></button></div>
    </section>
     <div class="story-body">
-
-    <h3>복지관에 가기 어려운 동네를 찾는 두 가지 방법</h3><p>고령 생활인구를 바탕으로 격자별 접근성을 예측했습니다. 거리와 버스 정류소 수로 계산한 점수가 예측치보다 낮은 곳을 추리고, 접근성이 낮은 격자가 모여 있는지도 DBSCAN으로 분석했습니다.</p><p>서울 경계에서는 시 안쪽에 있는 복지관보다 이웃 도시의 복지관이 더 가까울 수 있습니다. 인접 지역의 복지관까지 포함하면 이동 거리가 얼마나 달라지는지도 비교했습니다.</p>
-    <div class="demo"><small>공간 데이터 분석</small><h3>취약 후보 지역 선정 기준</h3>
+     <section class="case-row" data-part="process">
+      <h3 tabindex="-1">작업 과정</h3>
+      <div class="case-text"><h4>복지관에 가기 어려운 지역을 찾는 두 가지 기준</h4>
+       <p>고령 생활인구를 바탕으로 격자별 접근성을 예측했습니다. 거리와 버스 정류소 수로 계산한 점수가 예측치보다 낮은 곳을 추리고, 접근성이 낮은 격자가 모여 있는지도 DBSCAN으로 분석했습니다.</p><p>서울 경계에서는 시 안쪽에 있는 복지관보다 이웃 도시의 복지관이 더 가까울 수 있습니다. 인접 지역의 복지관까지 포함하면 이동 거리가 얼마나 달라지는지도 비교했습니다.</p>
+      </div>
+     </section>
+     <section class="case-row" data-part="result">
+      <h3 tabindex="-1">분석 결과</h3>
+      <div class="case-text"><p>회귀 분석의 잔차를 기준으로는 286개, 군집 분석으로는 44개 격자가 취약 지역 후보에 들었습니다. 두 기준에 모두 해당할 수 있어 지도에 따로 표시했습니다.</p><div class="demo"><small>공간 데이터 분석</small><h3>취약 후보 지역 선정 기준</h3>
    <div class="options"><button aria-pressed="true">회귀 잔차</button><button aria-pressed="false">공간 군집</button></div>
    <div aria-live="polite"><div class="answer" >
    <b>286개 격자</b>
@@ -507,20 +682,36 @@
    <p>접근성 모형의 추정값과 관측값 사이에 차이가 큰 곳을 골랐습니다.</p></div><div class="answer" hidden>
    <b>44개 격자</b>
 
-   <p>DBSCAN으로 군집을 찾았습니다. 앞서 고른 격자와 일부 겹칠 수 있습니다.</p></div></div></div>
-    <h3>분석 결과</h3><p>회귀 분석의 잔차를 기준으로는 286개, 군집 분석으로는 44개 격자가 취약 지역 후보에 들었습니다. 두 기준에 모두 해당할 수 있어 지도에 따로 표시했습니다.</p>
-    <a class="deep" href="https://github.com/tae-uk-k/seoul-elderly-welfare-access" target="_blank" rel="noreferrer">분석 자료와 코드 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-    <a class="forward" href="#project/pet"><small>다음 프로젝트</small><strong>데이터베이스 프라이버시 연구</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
-    </div></div></article></template><template id="case-pet"><article data-key="pet" data-kind="연구">
-    <div class="bar"><span>산학협력 과제 &nbsp; / &nbsp; 2026.04 – 08</span><button data-close aria-label="상세 닫기"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
-    <div class="story">
-    <div class="story-intro">
-    <h2 id="project-title">데이터베이스 프라이버시 연구</h2>
-    <p class="outcome">숭실대학교 DIP Lab · 산학협력 연구</p>
-    <p class="summary">숭실대 DIP Lab의 산학협력 과제에서 질의 이력 기반 감사(History-aware Query Auditing)를 연구했습니다.</p>
-    <dl class="case-facts"><dt>역할</dt><dd class="case-role">통계 조회 조건 조사 · 개인정보 노출 시나리오 검증</dd><dt>분야</dt><dd class="terms"><span>Query Auditing</span> <span>Privacy-Enhancing Technologies (PETs)</span></dd></dl>
-    <p class="contribution"><b>연구 기여</b>실제 통계 서비스에서 사용자가 어떤 조건으로 집단을 나눌 수 있는지 조사했습니다. 조회 결과를 조합해 개인의 정보를 알아낼 수 있는 사례를 검토하고 선행 연구와 비교했습니다.</p>
+   <p>DBSCAN으로 군집을 찾았습니다. 앞서 고른 격자와 일부 겹칠 수 있습니다.</p></div></div></div></div>
+     </section>
+     <a class="forward" href="#project/pet"><small>다음 프로젝트</small><strong>데이터베이스 프라이버시 연구</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
+    </div>
    </div>
+  </article></template><template id="case-pet"><article data-key="pet" data-kind="연구">
+   <div class="bar">
+    <nav class="case-nav" aria-label="프로젝트 상세">
+     <button data-jump="intro" aria-current="location">개요</button>
+     <button data-jump="process">연구 과정</button>
+     <button data-jump="result">결과</button>
+    </nav>
+    <button data-close aria-label="상세 닫기">닫기 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+   </div>
+   <div class="story">
+    <div class="story-intro" data-part="intro">
+     <div class="case-date">산학협력 과제<span>2026.04 – 08</span></div>
+     <h2 id="project-title" tabindex="-1">데이터베이스 프라이버시 연구</h2>
+     <p class="summary">여러 통계를 조합하면 개인정보가 드러날 수 있습니다. 이전 조회 기록을 바탕으로 이 위험을 판단하는 ‘질의 이력 기반 감사’를 연구했습니다.</p>
+     <dl class="case-facts">
+      <dt>역할</dt><dd class="case-role">통계 조회 조건 조사 · 개인정보 노출 시나리오 검증</dd>
+      <dt>분야</dt><dd class="terms"><span>History-aware Query Auditing</span> <span>Privacy-Enhancing Technologies (PETs)</span></dd>
+      <dt>소속</dt><dd class="outcome">숭실대학교 DIP Lab · 산학협력 연구</dd>
+     </dl>
+    </div>
+    <section class="case-credit">
+     <h3>연구 기여</h3>
+     <p class="contribution">실제 통계 서비스에서 사용자가 어떤 조건으로 집단을 나눌 수 있는지 조사했습니다. 조회 결과를 조합해 개인의 정보를 알아낼 수 있는 사례를 검토하고 선행 연구와 비교했습니다.</p>
+
+    </section>
     <section class="viewer" aria-label="데이터베이스 프라이버시 연구 작업 자료" aria-roledescription="갤러리">
     <div class="legend">
       <div class="photo-copy" aria-live="polite" aria-atomic="true"><div><b>01 / 01</b> <small>연구 내용 재구성</small></div><span>질의 이력 기반 감사의 분석 범위</span></div>
@@ -535,9 +726,15 @@
       <img src="media/query-audit.svg" width="1200" height="720" alt="" draggable="false"></button></div>
    </section>
     <div class="story-body">
-
-    <h3>두 합계의 차이로 한 사람의 소득을 알 수 있다면</h3><p>어느 집단의 소득 합계를 알고 있다고 가정해 보겠습니다. 여기에 한 사람만 추가해 다시 합계를 구하면 두 값의 차이가 곧 그 사람의 소득입니다.</p><p>이런 경우에는 새로 요청한 통계만 봐서는 위험을 알기 어렵습니다. 같은 사용자가 앞서 조회한 통계와 대상이 얼마나 겹치는지까지 살펴야 합니다.</p>
-    <div class="demo"><small>데이터베이스 프라이버시</small><h3>질의 감사의 분석 범위</h3>
+     <section class="case-row" data-part="process">
+      <h3 tabindex="-1">연구 과정</h3>
+      <div class="case-text"><h4>두 합계의 차이로 드러나는 한 사람의 소득</h4>
+       <p>어느 집단의 소득 합계를 알고 있다고 가정해 보겠습니다. 여기에 한 사람만 추가해 다시 합계를 구하면 두 값의 차이가 곧 그 사람의 소득입니다.</p><p>이런 경우에는 새로 요청한 통계만 봐서는 위험을 알기 어렵습니다. 같은 사용자가 앞서 조회한 통계와 대상이 얼마나 겹치는지까지 살펴야 합니다.</p>
+      </div>
+     </section>
+     <section class="case-row" data-part="result">
+      <h3 tabindex="-1">연구 결과</h3>
+      <div class="case-text"><p>사례별로 어떤 과거 조회 기록을 찾아야 하는지 정리했습니다. 선행 연구마다 어떤 노출 위험을 다뤘고 어떤 기준으로 위험을 판단했는지도 비교했습니다.</p><div class="demo"><small>데이터베이스 프라이버시</small><h3>질의 감사의 분석 범위</h3>
    <div class="options"><button aria-pressed="true">개별 질의</button><button aria-pressed="false">질의 이력</button><button aria-pressed="false">선행 연구</button></div>
    <div aria-live="polite"><div class="answer" >
    <b>단일 조회의 공개 범위</b>
@@ -548,20 +745,36 @@
    <p>여러 조회의 대상 범위가 겹칠 때 추가로 드러나는 정보와 감사에 필요한 이력 검색 조건을 분석합니다.</p></div><div class="answer" hidden>
    <b>문제 정의와 적용 기법</b>
 
-   <p>문제 정의를 중심으로 비교한 연구 14편과 기법을 중심으로 비교한 연구 15편을 구분했습니다.</p></div></div></div>
-    <h3>연구 결과</h3><p>사례별로 어떤 과거 조회 기록을 찾아야 하는지 정리했습니다. 선행 연구마다 어떤 노출 위험을 다뤘고 어떤 기준으로 위험을 판단했는지도 비교했습니다.</p>
-
-    <a class="forward" href="#project/diary"><small>다음 프로젝트</small><strong>영상 일기</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
-    </div></div></article></template><template id="case-diary"><article data-key="diary" data-kind="기획">
-    <div class="bar"><span>영상 일기 &nbsp; / &nbsp; 2025.12</span><button data-close aria-label="상세 닫기"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
-    <div class="story">
-    <div class="story-intro">
-    <h2 id="project-title">영상 일기</h2>
-    <p class="outcome">모바일 앱 시제품 검토</p>
-    <p class="summary">하루를 영상으로 남기고 날짜별로 꺼내 보는 Flutter 앱 시제품입니다.</p>
-    <dl class="case-facts"><dt>역할</dt><dd class="case-role">촬영 오류 발견 · 기본 카메라 연동 제안</dd><dt>기술</dt><dd class="terms"><span>Flutter</span> <span>SQLite</span></dd></dl>
-    <p class="contribution"><b>담당 업무</b>촬영을 마쳤는데도 달력에 영상이 뜨지 않는 문제를 찾아 공유했습니다. 촬영은 휴대폰의 기본 카메라에 맡기자고 제안했습니다.</p>
+   <p>문제 정의를 중심으로 비교한 연구 14편과 기법을 중심으로 비교한 연구 15편을 구분했습니다.</p></div></div></div></div>
+     </section>
+     <a class="forward" href="#project/diary"><small>다음 프로젝트</small><strong>영상 일기</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
+    </div>
    </div>
+  </article></template><template id="case-diary"><article data-key="diary" data-kind="기획">
+   <div class="bar">
+    <nav class="case-nav" aria-label="프로젝트 상세">
+     <button data-jump="intro" aria-current="location">개요</button>
+     <button data-jump="process">작업 과정</button>
+     <button data-jump="result">결과</button>
+    </nav>
+    <button data-close aria-label="상세 닫기">닫기 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+   </div>
+   <div class="story">
+    <div class="story-intro" data-part="intro">
+     <div class="case-date">영상 일기<span>2025.12</span></div>
+     <h2 id="project-title" tabindex="-1">영상 일기</h2>
+     <p class="summary">하루를 영상으로 남기고 날짜별로 꺼내 보는 Flutter 앱 시제품입니다.</p>
+     <dl class="case-facts">
+      <dt>역할</dt><dd class="case-role">촬영 오류 발견 · 기본 카메라 연동 제안</dd>
+      <dt>기술</dt><dd class="terms"><span>Flutter</span> <span>SQLite</span></dd>
+      <dt>단계</dt><dd class="outcome">모바일 앱 시제품 검토</dd>
+     </dl>
+    </div>
+    <section class="case-credit">
+     <h3>맡은 일</h3>
+     <p class="contribution">촬영을 마쳤는데도 달력에 영상이 뜨지 않는 문제를 찾아 공유했습니다. 촬영은 휴대폰의 기본 카메라에 맡기자고 제안했습니다.</p>
+
+    </section>
     <section class="viewer" aria-label="영상 일기 작업 자료" aria-roledescription="갤러리">
     <div class="legend">
       <div class="photo-copy" aria-live="polite" aria-atomic="true"><div><b>01 / 05</b> <small>디자인 시안</small></div><span>날짜별 영상 개수와 월간 달력</span></div>
@@ -580,9 +793,15 @@
       <img src="media/mini-diary-menu.webp" width="864" height="1640" alt="" draggable="false"></button></div>
    </section>
     <div class="story-body">
-
-    <h3>방금 찍은 영상이 저장됐을까</h3><p>달력에 아무것도 뜨지 않으면 미리보기를 만드는 중인지, 영상이 아예 저장되지 않았는지 구별하기 어렵습니다.</p><p>시제품에서는 원본부터 복사한 뒤 파일 경로를 SQLite에 기록합니다. 미리보기 이미지는 따로 만듭니다. 이 부분을 포함한 시제품 코드는 AI가 작성했습니다.</p>
-    <div class="demo"><small>동작 예시</small><h3>촬영·저장·미리보기 처리 순서</h3>
+     <section class="case-row" data-part="process">
+      <h3 tabindex="-1">작업 과정</h3>
+      <div class="case-text"><h4>영상 저장과 미리보기 생성 분리</h4>
+       <p>달력에 아무것도 뜨지 않으면 미리보기를 만드는 중인지, 영상이 아예 저장되지 않았는지 구별하기 어렵습니다.</p><p>시제품에서는 원본부터 복사한 뒤 파일 경로를 SQLite에 기록합니다. 미리보기 이미지는 따로 만듭니다. 이 부분을 포함한 시제품 코드는 AI가 작성했습니다.</p>
+      </div>
+     </section>
+     <section class="case-row" data-part="result">
+      <h3 tabindex="-1">시제품</h3>
+      <div class="case-text"><p>달력에는 그날 저장한 영상 수를 기준으로 기록이 표시됩니다. 미리보기가 아직 없어도 원본은 바로 열 수 있습니다.</p><div class="demo"><small>동작 예시</small><h3>촬영·저장·미리보기 처리 순서</h3>
    <div class="options"><button aria-pressed="true">촬영</button><button aria-pressed="false">저장</button><button aria-pressed="false">미리보기</button></div>
    <div aria-live="polite"><div class="answer" >
    <b>기본 카메라 열기</b>
@@ -593,20 +812,36 @@
    <p>날짜별로 영상을 복사하고 SQLite에 기록합니다.</p></div><div class="answer" hidden>
    <b>썸네일 만들기</b>
 
-   <p>썸네일을 만드는 동안에도 달력에서는 영상 수를 확인합니다.</p></div></div></div>
-    <h3>시제품</h3><p>달력에는 그날 저장한 영상 수를 기준으로 기록이 표시됩니다. 미리보기가 아직 없어도 원본은 바로 열 수 있습니다.</p>
-
-    <a class="forward" href="#project/dayteacher"><small>다음 프로젝트</small><strong>데이티처</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
-    </div></div></article></template><template id="case-dayteacher"><article data-key="dayteacher" data-kind="출품">
-    <div class="bar"><span>단기 과외 &nbsp; / &nbsp; 2025.07 – 08</span><button data-close aria-label="상세 닫기"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
-    <div class="story">
-    <div class="story-intro">
-    <h2 id="project-title">데이티처</h2>
-    <p class="outcome">육군 창업경진대회 출품</p>
-    <p class="summary">시험 직전에 몇 시간만 과외를 받고 싶은 학생과 매주 시간을 내기 어려운 대학생을 연결하는 아이디어입니다.</p>
-    <dl class="case-facts"><dt>역할</dt><dd class="case-role">PM · 수업 매칭 방식과 수익 모델 설계</dd><dt>기획</dt><dd class="terms"><span>사용자 시나리오</span> <span>매칭 설계</span> <span>사업계획서</span></dd></dl>
-    <p class="contribution"><b>담당 업무</b>PM으로서 학생이 수업을 신청하고 튜터를 만나는 과정을 설계했습니다. 수업 한 건당 어떻게 수익을 낼지 정리해 팀 사업계획서에 담았습니다.</p>
+   <p>썸네일을 만드는 동안에도 달력에서는 영상 수를 확인합니다.</p></div></div></div></div>
+     </section>
+     <a class="forward" href="#project/dayteacher"><small>다음 프로젝트</small><strong>데이티처</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
+    </div>
    </div>
+  </article></template><template id="case-dayteacher"><article data-key="dayteacher" data-kind="출품">
+   <div class="bar">
+    <nav class="case-nav" aria-label="프로젝트 상세">
+     <button data-jump="intro" aria-current="location">개요</button>
+     <button data-jump="process">작업 과정</button>
+     <button data-jump="result">결과</button>
+    </nav>
+    <button data-close aria-label="상세 닫기">닫기 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+   </div>
+   <div class="story">
+    <div class="story-intro" data-part="intro">
+     <div class="case-date">단기 과외<span>2025.07 – 08</span></div>
+     <h2 id="project-title" tabindex="-1">데이티처</h2>
+     <p class="summary">시험 직전에 몇 시간만 과외를 받고 싶은 학생과 매주 시간을 내기 어려운 대학생을 연결하는 아이디어입니다.</p>
+     <dl class="case-facts">
+      <dt>역할</dt><dd class="case-role">PM · 수업 매칭 방식과 수익 모델 설계</dd>
+      <dt>기획</dt><dd class="terms"><span>사용자 시나리오</span> <span>매칭 설계</span> <span>사업계획서</span></dd>
+      <dt>출품</dt><dd class="outcome">육군 창업경진대회 출품</dd>
+     </dl>
+    </div>
+    <section class="case-credit">
+     <h3>맡은 일</h3>
+     <p class="contribution">PM으로서 학생이 수업을 신청하고 튜터를 만나는 과정을 설계했습니다. 수업 한 건당 어떻게 수익을 낼지 정리해 팀 사업계획서에 담았습니다.</p>
+
+    </section>
     <section class="viewer" aria-label="데이티처 작업 자료" aria-roledescription="갤러리">
     <div class="legend">
       <div class="photo-copy" aria-live="polite" aria-atomic="true"><div><b>01 / 01</b> <small>설명용 예시</small></div><span>수업 요청 시간과 튜터의 가능 시간 비교</span></div>
@@ -621,9 +856,15 @@
       <img src="media/mini-dayteacher-example.webp" width="1280" height="800" alt="" draggable="false"></button></div>
    </section>
     <div class="story-body">
-
-    <h3>이번 시험까지만 과외를 받을 수 있을까</h3><p>학생이 과목과 배우고 싶은 내용, 가능한 시간을 올리면 조건이 맞는 튜터가 답하는 방식입니다.</p><p>과외 기간은 짧게는 몇 시간, 길게는 일주일로 잡았습니다. 학생과 튜터가 장기 일정을 미리 정할 필요 없이 수업마다 약속을 잡을 수 있습니다.</p>
-    <div class="demo"><small>동작 예시</small><h3>단기 수업 요청 예시</h3>
+     <section class="case-row" data-part="process">
+      <h3 tabindex="-1">작업 과정</h3>
+      <div class="case-text"><h4>시험을 앞두고 한 번만 받는 과외</h4>
+       <p>학생이 과목과 배우고 싶은 내용, 가능한 시간을 올리면 조건이 맞는 튜터가 답하는 방식입니다.</p><p>과외 기간은 짧게는 몇 시간, 길게는 일주일로 잡았습니다. 학생과 튜터가 장기 일정을 미리 정할 필요 없이 수업마다 약속을 잡을 수 있습니다.</p>
+      </div>
+     </section>
+     <section class="case-row" data-part="result">
+      <h3 tabindex="-1">대회 출품</h3>
+      <div class="case-text"><p>2024년 8월 처음 구상한 아이디어를 팀원들과 사업계획서로 작성해 2025년 육군 창업경진대회에 출품했습니다.</p><div class="demo"><small>동작 예시</small><h3>단기 수업 요청 예시</h3>
    <div class="options"><button aria-pressed="true">학생</button><button aria-pressed="false">튜터</button><button aria-pressed="false">매칭</button></div>
    <div aria-live="polite"><div class="answer" >
    <b>토요일 두 시간</b>
@@ -634,52 +875,90 @@
    <p>평일에는 수업이 있지만 토요일 오후 두 시간은 도울 수 있습니다.</p></div><div class="answer" hidden>
    <b>토요일 오후 2시부터 4시까지</b>
 
-   <p>한 번의 요청에 필요한 시간과 가능한 시간을 맞추는 기획 예시입니다.</p></div></div></div>
-    <h3>대회 출품</h3><p>2024년 8월 처음 구상한 아이디어를 팀원들과 사업계획서로 작성해 2025년 육군 창업경진대회에 출품했습니다.</p>
-
-    <a class="forward" href="#project/visual"><small>다음 프로젝트</small><strong>VisualAlgo.io</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
-    </div></div></article></template><template id="case-visual"><article data-key="visual" data-kind="개발">
-    <div class="bar"><span>그래프 탐색 &nbsp; / &nbsp; 2025.06 – 11</span><button data-close aria-label="상세 닫기"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
-    <div class="story">
-    <div class="story-intro">
-    <h2 id="project-title">VisualAlgo.io</h2>
-    <p class="outcome">학습 사이트 공개</p>
-    <p class="summary">입력값을 바꿔 가며 알고리즘이 어떤 순서로 실행되는지 직접 확인하는 웹사이트입니다.</p>
-    <dl class="case-facts"><dt>역할</dt><dd class="case-role">그래프 탐색과 정렬 시각화 · 재생 기능 개발</dd><dt>기술</dt><dd class="terms"><span>JavaScript</span> <span>Vite</span></dd></dl>
-    <p class="contribution"><b>담당 업무</b>그래프를 탐색하고 배열을 정렬하는 과정을 애니메이션으로 만들었습니다. 재생 속도를 조절하거나 한 단계씩 넘겨 볼 수도 있습니다.</p>
+   <p>한 번의 요청에 필요한 시간과 가능한 시간을 맞추는 기획 예시입니다.</p></div></div></div></div>
+     </section>
+     <a class="forward" href="#project/visual"><small>다음 프로젝트</small><strong>VisualAlgo.io</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
+    </div>
    </div>
+  </article></template><template id="case-visual"><article data-key="visual" data-kind="개발">
+   <div class="bar">
+    <nav class="case-nav" aria-label="프로젝트 상세">
+     <button data-jump="intro" aria-current="location">개요</button>
+     <button data-jump="process">작업 과정</button>
+     <button data-jump="result">결과</button>
+    </nav>
+    <button data-close aria-label="상세 닫기">닫기 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+   </div>
+   <div class="story">
+    <div class="story-intro" data-part="intro">
+     <div class="case-date">그래프 탐색<span>2025.06 – 11</span></div>
+     <h2 id="project-title" tabindex="-1">VisualAlgo.io</h2>
+     <p class="summary">그래프 탐색과 정렬을 한 단계씩 실행해 보는 웹사이트입니다. 입력값에 따라 방문 순서와 배열이 어떻게 달라지는지 비교할 수 있습니다.</p>
+     <dl class="case-facts">
+      <dt>역할</dt><dd class="case-role">그래프 탐색과 정렬 시각화 · 재생 기능 개발</dd>
+      <dt>기술</dt><dd class="terms"><span>JavaScript</span> <span>Vite</span></dd>
+      <dt>공개</dt><dd class="outcome">학습 사이트 공개</dd>
+     </dl>
+    </div>
+    <section class="case-credit">
+     <h3>맡은 일</h3>
+     <p class="contribution">그래프를 탐색하고 배열을 정렬하는 과정을 애니메이션으로 만들었습니다. 재생 속도를 조절하거나 한 단계씩 넘겨 볼 수도 있습니다.</p>
+     <a class="deep case-link" href="https://tae-uk-k.github.io/VisualAlgo.io/graph-algorithms/topological_sort_clean/" target="_blank" rel="noreferrer">위상 정렬 실행 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </section>
     <section class="viewer" aria-label="VisualAlgo.io 작업 자료" aria-roledescription="갤러리">
     <div class="legend">
-      <div class="photo-copy" aria-live="polite" aria-atomic="true"><div><b>01 / 02</b> <small>실행 화면</small></div><span>진입 차수에 따른 정점 처리 순서</span></div>
+      <div class="photo-copy" aria-live="polite" aria-atomic="true"><div><b>01 / 02</b> <small>실행 화면</small></div><span>너비 우선 탐색의 방문 순서와 대기열</span></div>
       <div class="steps"><button data-expand aria-haspopup="dialog" aria-label="자료 확대" title="자료 확대"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M21 3l-7 7M3 14v7h7M3 21l7-7"/></svg></button>
        <button data-step="-1" aria-label="이전 자료"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></button><button data-step="1" aria-label="다음 자료"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></button></div>
     </div>
     <div class="screens">
 
-     <button data-zoom aria-haspopup="dialog" aria-label="진입 차수에 따른 정점 처리 순서 확대"><img draggable="false" alt="진입 차수에 따른 정점 처리 순서" src="media/visual4-1.png"></button>
+     <button data-zoom aria-haspopup="dialog" aria-label="너비 우선 탐색의 방문 순서와 대기열 확대"><img draggable="false" alt="너비 우선 탐색의 방문 순서와 대기열" src="media/visual4-2.png"></button>
     </div>
-    <div class="strip" role="group" aria-label="자료 선택" ><button data-select="0" data-src="media/visual4-1.png" data-caption="진입 차수에 따른 정점 처리 순서" data-kind="실행 화면" data-shape="wide" aria-label="1 / 2 · 실행 화면 · 진입 차수에 따른 정점 처리 순서" aria-pressed="true" tabindex="0">
-      <img src="media/mini-visual4-1.webp" width="1440" height="1140" alt="" draggable="false"></button><button data-select="1" data-src="media/visual4-2.png" data-caption="너비 우선 탐색의 방문 순서와 대기열" data-kind="실행 화면" data-shape="wide" aria-label="2 / 2 · 실행 화면 · 너비 우선 탐색의 방문 순서와 대기열" aria-pressed="false" tabindex="-1">
-      <img src="media/mini-visual4-2.webp" width="1440" height="1260" alt="" draggable="false"></button></div>
+    <div class="strip" role="group" aria-label="자료 선택" ><button data-select="0" data-src="media/visual4-2.png" data-caption="너비 우선 탐색의 방문 순서와 대기열" data-kind="실행 화면" data-shape="wide" aria-label="1 / 2 · 실행 화면 · 너비 우선 탐색의 방문 순서와 대기열" aria-pressed="true" tabindex="0">
+      <img src="media/mini-visual4-2.webp" width="1440" height="1260" alt="" draggable="false"></button><button data-select="1" data-src="media/visual4-1.png" data-caption="진입 차수에 따른 정점 처리 순서" data-kind="실행 화면" data-shape="wide" aria-label="2 / 2 · 실행 화면 · 진입 차수에 따른 정점 처리 순서" aria-pressed="false" tabindex="-1">
+      <img src="media/mini-visual4-1.webp" width="1440" height="1140" alt="" draggable="false"></button></div>
    </section>
     <div class="story-body">
-
-    <h3>다음에는 왜 저 정점으로 갈까</h3><p>색을 칠한 정점만 보면 어디를 방문했는지는 알 수 있습니다. 다음 정점을 고르는 규칙은 차례를 기다리는 정점까지 보일 때 이해하기 쉽습니다.</p><p>너비 우선 탐색을 할 때는 그래프 옆에 큐를, 깊이 우선 탐색을 할 때는 스택을 표시했습니다. 한 단계씩 넘기면 어느 정점이 들어오고 나가는지 보입니다.</p>
-    <div class="demo sorting"><small>동작 예시</small><h3>버블 정렬 단계별 실행</h3>
- <div class="sort-bars" aria-hidden="true"></div><p class="sort-log" aria-live="polite"></p><div class="options"><button data-sort="reset">처음으로</button><button data-sort="back">이전</button><button data-sort="step">다음 비교</button></div></div>
-    <h3>공개 페이지</h3><p>그래프 탐색과 정렬 학습 페이지를 공개했습니다. 정렬 화면에서는 어떤 원소끼리 자리를 바꿨는지, 지금까지 몇 번 비교했는지도 볼 수 있습니다.</p>
-    <a class="deep" href="https://tae-uk-k.github.io/VisualAlgo.io/graph-algorithms/topological_sort_clean/" target="_blank" rel="noreferrer">위상 정렬 실행 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-    <a class="forward" href="#project/wish"><small>다음 프로젝트</small><strong>WISH</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
-    </div></div></article></template><template id="case-wish"><article data-key="wish" data-kind="수상">
-    <div class="bar"><span>공간 기록 &nbsp; / &nbsp; 2024.05</span><button data-close aria-label="상세 닫기"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
-    <div class="story">
-    <div class="story-intro">
-    <h2 id="project-title">WISH</h2>
-    <p class="outcome">글로벌미디어학부 해커톤 학부장상 수상 · 4위</p>
-    <p class="summary">여행지나 모임 장소를 3D로 기록하고, 그날 함께한 사람끼리 다시 꺼내 볼 수 있습니다.</p>
-    <dl class="case-facts"><dt>역할</dt><dd class="case-role">기획 · 발표 · 3D 뷰어 화면 개발</dd><dt>기술</dt><dd class="terms"><span>React</span> <span>React Router</span></dd></dl>
-    <p class="contribution"><b>담당 업무</b>장소를 누구와 어떻게 공유할지 팀과 함께 정하고 해커톤 발표를 맡았습니다. 3D로 변환한 장소를 둘러보는 화면도 개발했습니다.</p>
+     <section class="case-row" data-part="process">
+      <h3 tabindex="-1">작업 과정</h3>
+      <div class="case-text"><h4>그래프 옆에 큐와 스택을 그린 이유</h4>
+       <p>색을 칠한 정점만 보면 어디를 방문했는지는 알 수 있습니다. 다음 정점을 고르는 규칙은 차례를 기다리는 정점까지 보일 때 이해하기 쉽습니다.</p><p>너비 우선 탐색을 할 때는 그래프 옆에 큐를, 깊이 우선 탐색을 할 때는 스택을 표시했습니다. 한 단계씩 넘기면 어느 정점이 들어오고 나가는지 보입니다.</p>
+      </div>
+     </section>
+     <section class="case-row" data-part="result">
+      <h3 tabindex="-1">공개 범위</h3>
+      <div class="case-text"><p>그래프 탐색과 정렬 학습 페이지를 공개했습니다. 정렬 화면에서는 어떤 원소끼리 자리를 바꿨는지, 지금까지 몇 번 비교했는지도 볼 수 있습니다.</p><div class="demo sorting"><small>동작 예시</small><h3>버블 정렬 단계별 실행</h3>
+ <div class="sort-bars" aria-hidden="true"></div><p class="sort-log" aria-live="polite"></p><div class="options"><button data-sort="reset">처음으로</button><button data-sort="back">이전</button><button data-sort="step">다음 비교</button></div></div></div>
+     </section>
+     <a class="forward" href="#project/wish"><small>다음 프로젝트</small><strong>WISH</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
+    </div>
    </div>
+  </article></template><template id="case-wish"><article data-key="wish" data-kind="수상">
+   <div class="bar">
+    <nav class="case-nav" aria-label="프로젝트 상세">
+     <button data-jump="intro" aria-current="location">개요</button>
+     <button data-jump="process">작업 과정</button>
+     <button data-jump="result">결과</button>
+    </nav>
+    <button data-close aria-label="상세 닫기">닫기 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+   </div>
+   <div class="story">
+    <div class="story-intro" data-part="intro">
+     <div class="case-date">공간 기록<span>2024.05</span></div>
+     <h2 id="project-title" tabindex="-1">WISH</h2>
+     <p class="summary">여행지나 모임 장소를 3D로 기록하고, 그날 함께한 사람끼리 다시 꺼내 볼 수 있습니다.</p>
+     <dl class="case-facts">
+      <dt>역할</dt><dd class="case-role">기획 · 발표 · 3D 뷰어 화면 개발</dd>
+      <dt>기술</dt><dd class="terms"><span>React</span> <span>React Router</span></dd>
+      <dt>수상</dt><dd class="outcome">글로벌미디어학부 해커톤 학부장상 수상 · 4위</dd>
+     </dl>
+    </div>
+    <section class="case-credit">
+     <h3>맡은 일</h3>
+     <p class="contribution">장소를 누구와 어떻게 공유할지 팀과 함께 정하고 해커톤 발표를 맡았습니다. 3D로 변환한 장소를 둘러보는 화면도 개발했습니다.</p>
+     <a class="deep case-link" href="https://github.com/6KKUN-WISH/Memorium/blob/main/src/pages/Vr.js" target="_blank" rel="noreferrer">팀 뷰어 코드 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </section>
     <section class="viewer" aria-label="WISH 작업 자료" aria-roledescription="갤러리">
     <div class="legend">
       <div class="photo-copy" aria-live="polite" aria-atomic="true"><div><b>01 / 06</b> <small>해커톤 시연</small></div><span>장소 사진과 VR 보기, 함께 남긴 반응</span></div>
@@ -699,9 +978,15 @@
       <img src="media/mini-wish-main.webp" width="780" height="1460" alt="" draggable="false"></button></div>
    </section>
     <div class="story-body">
-
-    <h3>누구에게 보여 주고 싶은 장소일까</h3><p>팀에서 두 가지 의견이 나왔습니다. 좋은 장소를 여러 사람에게 소개하자는 쪽과, 같이 갔던 사람들끼리 추억을 나누자는 쪽이었습니다.</p><p>저희는 같이 갔던 사람들끼리 기록을 나누기로 했습니다. 각자 그 공간을 다시 둘러보고 서로의 기록에 반응을 남길 수 있습니다.</p>
-    <div class="demo"><small>동작 예시</small><h3>공간 기록 공유 방식</h3>
+     <section class="case-row" data-part="process">
+      <h3 tabindex="-1">작업 과정</h3>
+      <div class="case-text"><h4>추억을 누구와 공유할지 정하기</h4>
+       <p>팀에서 두 가지 의견이 나왔습니다. 좋은 장소를 여러 사람에게 소개하자는 쪽과, 같이 갔던 사람들끼리 추억을 나누자는 쪽이었습니다.</p><p>저희는 같이 갔던 사람들끼리 기록을 나누기로 했습니다. 각자 그 공간을 다시 둘러보고 서로의 기록에 반응을 남길 수 있습니다.</p>
+      </div>
+     </section>
+     <section class="case-row" data-part="result">
+      <h3 tabindex="-1">수상 결과</h3>
+      <div class="case-text"><p>2024년 숭실대학교 글로벌미디어학부 해커톤에서 학부장상(4위)을 수상했습니다.</p><div class="demo"><small>동작 예시</small><h3>공간 기록 공유 방식</h3>
    <div class="options"><button aria-pressed="true">공개 피드</button><button aria-pressed="false">지인과 공유</button></div>
    <div aria-live="polite"><div class="answer" >
    <b>처음 보는 사람도 발견</b>
@@ -709,20 +994,36 @@
    <p>팀이 검토한 방향입니다. 새로운 장소를 알리고 방문을 유도하기 좋습니다.</p></div><div class="answer" hidden>
    <b>함께 다녀온 사람이 다시 방문</b>
 
-   <p>팀이 선택한 방향입니다. 사진을 고르면 장소를 다시 보고 반응을 남길 수 있습니다.</p></div></div></div>
-    <h3>수상</h3><p>2024년 숭실대학교 글로벌미디어학부 해커톤에서 학부장상(4위)을 수상했습니다.</p>
-    <a class="deep" href="https://github.com/6KKUN-WISH/Memorium/blob/main/src/pages/Vr.js" target="_blank" rel="noreferrer">팀 뷰어 코드 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-    <a class="forward" href="#project/home"><small>다음 프로젝트</small><strong>슈윗홈</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
-    </div></div></article></template><template id="case-home"><article data-key="home" data-kind="수상">
-    <div class="bar"><span>주거 리뷰 &nbsp; / &nbsp; 2023.11 – 2024.01</span><button data-close aria-label="상세 닫기"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
-    <div class="story">
-    <div class="story-intro">
-    <h2 id="project-title">슈윗홈</h2>
-    <p class="outcome">SSCC 해커톤 대상 수상 · 1위</p>
-    <p class="summary">숭실대 근처 자취방을 알아볼 때 매물 정보와 이전 거주자의 후기를 한곳에서 볼 수 있습니다.</p>
-    <dl class="case-facts"><dt>역할</dt><dd class="case-role">서비스 기획 · 매물 검색과 지도 연동</dd><dt>기술</dt><dd class="terms"><span>Figma</span> <span>Next.js</span> <span>TypeScript</span> <span>Tailwind CSS</span> <span>지도 API</span></dd></dl>
-    <p class="contribution"><b>담당 업무</b>팀원들과 검색 조건을 정하고, 매물 목록에서 고른 방의 위치를 지도에서 확인할 수 있게 두 화면을 연결했습니다.</p>
+   <p>팀이 선택한 방향입니다. 사진을 고르면 장소를 다시 보고 반응을 남길 수 있습니다.</p></div></div></div></div>
+     </section>
+     <a class="forward" href="#project/home"><small>다음 프로젝트</small><strong>슈윗홈</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
+    </div>
    </div>
+  </article></template><template id="case-home"><article data-key="home" data-kind="수상">
+   <div class="bar">
+    <nav class="case-nav" aria-label="프로젝트 상세">
+     <button data-jump="intro" aria-current="location">개요</button>
+     <button data-jump="process">작업 과정</button>
+     <button data-jump="result">결과</button>
+    </nav>
+    <button data-close aria-label="상세 닫기">닫기 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+   </div>
+   <div class="story">
+    <div class="story-intro" data-part="intro">
+     <div class="case-date">주거 리뷰<span>2023.11 – 2024.01</span></div>
+     <h2 id="project-title" tabindex="-1">슈윗홈</h2>
+     <p class="summary">숭실대 근처 자취방을 알아볼 때 매물 정보와 이전 거주자의 후기를 한곳에서 볼 수 있습니다.</p>
+     <dl class="case-facts">
+      <dt>역할</dt><dd class="case-role">서비스 기획 · 매물 검색과 지도 연동</dd>
+      <dt>기술</dt><dd class="terms"><span>Figma</span> <span>Next.js</span> <span>TypeScript</span> <span>Tailwind CSS</span> <span>지도 API</span></dd>
+      <dt>수상</dt><dd class="outcome">SSCC 해커톤 대상 수상 · 1위</dd>
+     </dl>
+    </div>
+    <section class="case-credit">
+     <h3>맡은 일</h3>
+     <p class="contribution">팀원들과 검색 조건을 정했습니다. 목록에서 방을 고르면 지도에 위치가 표시되도록 두 화면을 연결했습니다.</p>
+     <a class="deep case-link" href="https://github.com/tae-uk-k/SSU-with-home" target="_blank" rel="noreferrer">슈윗홈 저장소 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </section>
     <section class="viewer" aria-label="슈윗홈 작업 자료" aria-roledescription="갤러리">
     <div class="legend">
       <div class="photo-copy" aria-live="polite" aria-atomic="true"><div><b>01 / 02</b> <small>팀 구현</small></div><span>동작구 상도동 매물 검색 결과</span></div>
@@ -738,16 +1039,23 @@
       <img src="media/mini-home-feed.webp" width="2160" height="2616" alt="" draggable="false"></button></div>
    </section>
     <div class="story-body">
-
-    <h3>밤에도 조용한 방인지 궁금하다면</h3><p>월세와 면적은 매물 정보에 나옵니다. 밤에 창문을 열어도 조용한지는 그 방에 살아 본 사람에게 묻는 게 빠릅니다.</p><p>지역과 월세, 주거 형태로 매물을 추린 다음 지도에서 방을 고르면 그곳에 살았던 사람이 남긴 후기를 읽을 수 있습니다.</p>
-    <div class="demo simulation housing">
+     <section class="case-row" data-part="process">
+      <h3 tabindex="-1">작업 과정</h3>
+      <div class="case-text"><h4>매물 정보 옆에 실거주 후기를 둔 이유</h4>
+       <p>월세와 면적은 매물 정보에 나옵니다. 밤에 창문을 열어도 조용한지는 그 방에 살아 본 사람에게 묻는 게 빠릅니다.</p><p>지역과 월세, 주거 형태로 매물을 추린 다음 지도에서 방을 고르면 그곳에 살았던 사람이 남긴 후기를 읽을 수 있습니다.</p>
+      </div>
+     </section>
+     <section class="case-row" data-part="result">
+      <h3 tabindex="-1">수상 결과</h3>
+      <div class="case-text"><p>2023년 SSCC 해커톤에서 대상(1위)을 수상했습니다. 매물 검색과 목록 화면 코드는 팀 저장소에 공개했습니다.</p><div class="demo simulation housing">
      <small>검색 시연 · 가상 매물</small><h3>월세와 주거 형태로 방 찾기</h3>
      <div class="options" role="group" aria-label="방 종류 선택"><button aria-pressed="true">전체</button><button aria-pressed="false">원룸</button><button aria-pressed="false">오피스텔</button></div>
      <label class="rent">월세 상한 <output>65만 원</output>
      <input type="range" aria-label="월세 상한" min="35" max="65" step="5" value="65"></label>
      <div class="found" aria-live="polite"></div>
+   </div></div>
+     </section>
+     <a class="forward" href="#project/seelo"><small>다음 프로젝트</small><strong>seelo</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
+    </div>
    </div>
-    <h3>수상</h3><p>2023년 SSCC 해커톤에서 대상(1위)을 수상했습니다. 매물 검색과 목록 화면 코드는 팀 저장소에 공개했습니다.</p>
-    <a class="deep" href="https://github.com/tae-uk-k/SSU-with-home" target="_blank" rel="noreferrer">슈윗홈 저장소 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-    <a class="forward" href="#project/seelo"><small>다음 프로젝트</small><strong>seelo</strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5l7 7-7 7"/></svg></a>
-    </div></div></article></template></body></html>
+  </article></template></body></html>
